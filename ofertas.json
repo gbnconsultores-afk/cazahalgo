@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-25T15:50:00Z",
+  "actualizado": "2026-11-25T23:42:00Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -1214,6 +1214,127 @@
       "comision_pct": 7,
       "vendidos": "+500",
       "url_afiliado": "https://s.click.aliexpress.com/e/_c3JRnWNT"
+    },
+    {
+      "id": "AMZ-006",
+      "tienda": "Amazon",
+      "categoria": "Deportes",
+      "nombre": "Scooter eléctrico HONEYWHALE M2 Pro",
+      "precio": 4748.99,
+      "precio_antes": 9999,
+      "imagen": "https://m.media-amazon.com/images/I/61NEozWBNFL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0CLDJK594",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-007",
+      "tienda": "Amazon",
+      "categoria": "Accesorios iPhone",
+      "nombre": "Power bank Anker Qi2 15 W MagSafe",
+      "precio": 709.94,
+      "precio_antes": 1199,
+      "imagen": "https://m.media-amazon.com/images/I/613gYJ9nl8L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0F29J6H1V",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-008",
+      "tienda": "Amazon",
+      "categoria": "Deportes",
+      "nombre": "Triciclo eléctrico HONEYWHALE 008V",
+      "precio": 2759.08,
+      "precio_antes": 4399,
+      "imagen": "https://m.media-amazon.com/images/I/71b+0pNeQ1L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0HJ826XDB",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-009",
+      "tienda": "Amazon",
+      "categoria": "Cocina",
+      "nombre": "Freidora de aire digital Oster 4 L",
+      "precio": 948,
+      "precio_antes": 1450,
+      "imagen": "https://m.media-amazon.com/images/I/81dpgRX8OiL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0DKXY1RMP",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-010",
+      "tienda": "Amazon",
+      "categoria": "Audio",
+      "nombre": "Audífonos Baseus EP10 Pro con cancelación de ruido · precio con cupón de Amazon",
+      "precio": 439.99,
+      "precio_antes": 699.99,
+      "imagen": "https://m.media-amazon.com/images/I/513zYa51IcL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0H15CYWZN",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-011",
+      "tienda": "Amazon",
+      "categoria": "Hogar",
+      "nombre": "Zapatero SONGMICS de 4 niveles, metal, 16 a 20 pares · precio con cupón de Amazon",
+      "precio": 399.49,
+      "precio_antes": 654.99,
+      "imagen": "https://m.media-amazon.com/images/I/81VrjZprV0L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B07BN959SN",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-012",
+      "tienda": "Amazon",
+      "categoria": "Herramientas",
+      "nombre": "Linterna táctica PHILIPS SFL2154 3500 lm recargable · precio con cupón de Amazon",
+      "precio": 485.51,
+      "precio_antes": 699,
+      "imagen": "https://m.media-amazon.com/images/I/71o7q++uXjL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0GGMWW2C2",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-013",
+      "tienda": "Amazon",
+      "categoria": "Deportes",
+      "nombre": "Caminadora eléctrica Altera 2 HP con control remoto · precio con cupón de Amazon",
+      "precio": 1630.2,
+      "precio_antes": 2399,
+      "imagen": "https://m.media-amazon.com/images/I/51F8JkeWz0L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0H2BTJSJY",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-014",
+      "tienda": "Amazon",
+      "categoria": "Hogar",
+      "nombre": "Pasto sintético Color Carpet Garden 5 x 2 m · precio con cupón de Amazon",
+      "precio": 993.52,
+      "precio_antes": 1299,
+      "imagen": "https://m.media-amazon.com/images/I/71G0hsKoqsL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B086M41X6L",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-015",
+      "tienda": "Amazon",
+      "categoria": "Salud",
+      "nombre": "Masajeador de hombros con calor, inalámbrico · precio con cupón de Amazon",
+      "precio": 1039.99,
+      "precio_antes": 1299.99,
+      "imagen": "https://m.media-amazon.com/images/I/71K8ar6wo7L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0BX3X7ZKX",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
+    },
+    {
+      "id": "AMZ-016",
+      "tienda": "Amazon",
+      "categoria": "Herramientas",
+      "nombre": "Arrancador de batería HUSEYTA 6000 A con compresor · precio con cupón de Amazon",
+      "precio": 812.69,
+      "precio_antes": 1012.69,
+      "imagen": "https://m.media-amazon.com/images/I/716BseoQZxL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.mx/dp/B0FSKT6HVG",
+      "fecha_consulta": "2026-11-25T23:42:00Z"
     }
   ],
   "whatsapp_canal": "",
@@ -1278,6 +1399,13 @@
       "titulo": "Cupones de tiendas en Mercado Libre",
       "condicion": "Actívalos con tu cuenta. Cada tienda fija compra mínima, tope y vigencia.",
       "url": "https://www.mercadolibre.com.mx/cupones",
+      "afiliado": false
+    },
+    {
+      "tienda": "Amazon",
+      "titulo": "Cupones de Amazon: descuento extra al pagar",
+      "condicion": "Activa el cupón en la página del producto antes de comprar. Cada cupón tiene vigencia y límite.",
+      "url": "https://www.amazon.com.mx/deals?bubble-id=deals-collection-coupons",
       "afiliado": false
     }
   ],
