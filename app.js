@@ -14,6 +14,18 @@
   const vnum = (v) => { if (!v) return 0; const m = String(v).replace(/[+,\s]/g, '').match(/(\d+)(mil)?/i); return m ? Number(m[1]) * (m[2] ? 1000 : 1) : 0; };
   const ofertas = (data.ofertas || []).filter((o) => o.activa !== false).map((o) => ({ ...o, pct: o.precio_antes > o.precio ? Math.round((1 - o.precio / o.precio_antes) * 100) : 0, ahorro: o.precio_antes > o.precio ? o.precio_antes - o.precio : 0, nv: vnum(o.vendidos) }));
   ofertas.forEach((o) => { o.score = o.pct + (o.comision_pct || 0) * 1.5 + Math.log10(1 + o.nv) * 6; });
+  (() => { // Hero: cupón destacado + top 3 del día
+    const hp = $('#heroPromo'); if (!hp) return;
+    const cup = (data.cupones || []).find((c) => c.codigo || seguro(c.url));
+    const top = ofertas.filter((o) => o.pct >= 30 && o.imagen && seguro(o.url_afiliado || o.url)).sort((a, b) => b.pct - a.pct).slice(0, 3);
+    if (!cup && !top.length) return;
+    hp.innerHTML = `${cup ? `<div class="hp-cupon"><span class="hp-k">CUPÓN ${esc(cup.tienda).toUpperCase()}</span><b>${esc(cup.titulo)}</b><small>${esc(cup.condicion)}</small>
+      <div class="hp-cod">${cup.codigo ? `<code>${esc(cup.codigo)}</code><button type="button" data-copy="${esc(cup.codigo)}">Copiar</button>` : ''}${seguro(cup.url) ? `<a href="${esc(seguro(cup.url))}" target="_blank" rel="sponsored nofollow noopener">Usar cupón</a>` : ''}</div>
+      <span class="hp-af">Afiliado · publicidad</span></div>` : ''}
+      ${top.length ? `<div class="hp-top"><div class="hp-th"><span>🔥 Top de hoy</span><a href="#ofertas-sec" data-ord="desc">Ver más ›</a></div>
+      ${top.map((o) => `<a class="hp-it" href="${esc(seguro(o.url_afiliado || o.url))}" target="_blank" rel="sponsored nofollow noopener"><span class="hp-f"><img src="${esc(o.imagen)}" alt="" loading="lazy" referrerpolicy="no-referrer"></span><span class="hp-n">${esc(o.nombre)}</span><span class="hp-p">${fmt(o.precio)} <em>-${o.pct}%</em></span></a>`).join('')}
+      <span class="hp-af">Enlaces de afiliado · ${esc(top[0].tienda)} y más</span></div>` : ''}`;
+  })();
   const KEY = 'cz_guardadas'; const puede = () => !!(window.CZ_PRIV && window.CZ_PRIV.funcional());
   let guard = new Set(); try { if (puede()) guard = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch { /* sin almacenamiento */ }
   const saveG = () => { try { if (puede()) localStorage.setItem(KEY, JSON.stringify([...guard])); } catch { /* ignorar */ } $('#nGuard').textContent = guard.size; };
