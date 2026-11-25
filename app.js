@@ -6,7 +6,7 @@
   const fmt = (n) => '$' + Number(n).toLocaleString('es-MX', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
   const seguro = (u) => { try { const x = new URL(u); return x.protocol === 'https:' ? x.href : ''; } catch { return ''; } };
   const toast = (t) => { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => e.classList.remove('on'), 1800); };
-  const copiar = async (t) => { try { await navigator.clipboard.writeText(t); toast('Copiado: ' + t); } catch { toast('Código: ' + t); } };
+  const copiar = async (t) => { try { await navigator.clipboard.writeText(t); toast(/^https?:/.test(t) ? '¡Enlace copiado! Pégalo en tu chat para compartirlo' : 'Copiado: ' + t); } catch { toast('Código: ' + t); } };
   let data;
   try { data = await (await fetch('ofertas.json', { cache: 'no-store' })).json(); }
   catch { $('#ofertas').innerHTML = '<p>No se pudieron cargar las ofertas. Intenta de nuevo.</p>'; return; }
@@ -48,7 +48,7 @@
         ${o.ahorro || o.vendidos ? `<span class="ahorro">${o.ahorro ? 'Ahorras ' + fmt(Math.round(o.ahorro)) : ''}${o.ahorro && o.vendidos ? ' · ' : ''}${o.vendidos ? `<span class="vend">${esc(o.vendidos)} vendidos</span>` : ''}</span>` : ''}
         <span class="fecha${h > 24 ? ' vieja' : ''}">${h > 24 ? 'Verifica el precio en la tienda · ' : ''}Revisado ${fTxt}</span>
         <div class="botones">${btns.join('')}
-          <div class="compartir"><a href="https://wa.me/?text=${encodeURIComponent(share)}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent('https://cazahalgo.com/#' + o.id)}" target="_blank" rel="noopener">Facebook</a><button type="button" data-copy="${esc('https://cazahalgo.com/#' + o.id)}">Copiar</button></div>
+          <div class="compartir"><span class="comp-t">Compártela con tus amigos</span><div class="comp-b"><a class="c-wa" href="https://wa.me/?text=${encodeURIComponent(share)}" target="_blank" rel="noopener" aria-label="Compartir por WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.3 2.6 2.2 4.9 4.9 5.9l1.2-1.2 1.9.8-.3 1.8c-4.2.3-8.2-3.7-7.9-7.9l1.8-.3.8 1.9Z" fill="currentColor"/></svg></a><a class="c-fb" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent('https://cazahalgo.com/#' + o.id)}" target="_blank" rel="noopener" aria-label="Compartir en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5a20 20 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.2H8v3h2.4V21Z" fill="currentColor"/></svg></a><button type="button" class="c-cp" data-copy="${esc('https://cazahalgo.com/#' + o.id)}" aria-label="Copiar enlace" title="Copiar enlace"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Copiar enlace</span></button></div></div>
         </div>
       </div></article>`;
   }
