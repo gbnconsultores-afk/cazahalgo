@@ -18,7 +18,7 @@ html{scroll-behavior:smooth}
 body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--navy);background:#ededed;line-height:1.45}
 a{color:var(--navy)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.wrap{max-width:1880px;margin:0 auto;padding:0 clamp(12px,2vw,32px)}
 .top{border-bottom:1px solid var(--linea);background:#fff;position:sticky;top:0;z-index:20}
 .top-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
 .logo img{height:38px;width:auto;display:block}
@@ -127,7 +127,7 @@ a{color:var(--navy)}
 
 /* Aviso de privacidad / cookies */
 .priv{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:3px solid var(--naranja);box-shadow:0 -4px 16px rgba(14,39,71,.18)}
-.priv-in{max-width:1100px;margin:0 auto;padding:12px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.priv-in{max-width:1880px;margin:0 auto;padding:12px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .priv-in p{flex:1 1 420px;margin:0;font-size:13px;color:var(--navy)}
 .priv-btn{display:flex;gap:8px}
 .priv-btn .btn{width:auto;padding:9px 16px}
