@@ -131,6 +131,7 @@ a{color:var(--navy)}
 .priv-in p{flex:1 1 420px;margin:0;font-size:13px;color:var(--navy)}
 .priv-btn{display:flex;gap:8px}
 .priv-btn .btn{width:auto;padding:9px 16px}
+.priv-btn [data-p="todas"]{background:var(--naranja);border:1px solid var(--naranja);color:#fff}
 .enlace{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
 .tabla-legal{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0;background:#fff}
 .tabla-legal th,.tabla-legal td{border:1px solid var(--linea);padding:6px 8px;text-align:left;vertical-align:top}
