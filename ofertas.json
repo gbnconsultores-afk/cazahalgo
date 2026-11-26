@@ -1065,6 +1065,45 @@
       "imagen": "https://m.media-amazon.com/images/I/716BseoQZxL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0FSKT6HVG",
       "fecha_consulta": "2026-11-26T13:32:43Z"
+    },
+    {
+      "id": "ML-154",
+      "tienda": "Mercado Libre",
+      "categoria": "Herramientas",
+      "nombre": "Escalera telescópica de aluminio tipo tijera, 16 peldaños, 5 m",
+      "precio": 1899,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_974802-MLA120100681284_112026-F.webp",
+      "fecha_consulta": "2026-11-26T13:20",
+      "precio_antes": 3466,
+      "comision_pct": 19,
+      "vendidos": "+5 mil",
+      "url_afiliado": "https://meli.la/1WKpA9b"
+    },
+    {
+      "id": "ML-155",
+      "tienda": "Mercado Libre",
+      "categoria": "Ropa",
+      "nombre": "Chaqueta cortavientos impermeable unisex para montañismo",
+      "precio": 298.6,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_938997-MLM108783613021_032026-F-chaqueta-casual-montanismo-cortavientos-e-impermeable-unisex.webp",
+      "fecha_consulta": "2026-11-26T13:20",
+      "precio_antes": 498,
+      "comision_pct": 18,
+      "vendidos": "+50 mil",
+      "url_afiliado": "https://meli.la/2GH4gwW"
+    },
+    {
+      "id": "ML-156",
+      "tienda": "Mercado Libre",
+      "categoria": "Hogar",
+      "nombre": "Guantes de nitrilo sin látex y sin polvo, 500 piezas",
+      "precio": 379,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_893229-MLM117898140165_092026-F-guantes-de-nitrilo-libre-de-latex-sin-polvo-azul-negro-500pz.webp",
+      "fecha_consulta": "2026-11-26T13:22",
+      "precio_antes": 599,
+      "comision_pct": 19,
+      "vendidos": "+100 mil",
+      "url_afiliado": "https://meli.la/1KLFQhj"
     }
   ],
   "whatsapp_canal": "",
