@@ -1,19 +1,7 @@
 {
-  "actualizado": "2026-11-26T13:32:43Z",
+  "actualizado": "2026-11-27T13:45:00Z",
   "whatsapp": "",
   "ofertas": [
-    {
-      "id": "ML-003",
-      "tienda": "Mercado Libre",
-      "categoria": "Hogar",
-      "nombre": "Asador de carbón móvil BBQ con temperatura ajustable",
-      "precio": 1659,
-      "precio_antes": 3000,
-      "comision_pct": 19,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_807757-MLA110892061302_052026-AB.webp",
-      "url_afiliado": "https://meli.la/2sa6aQo",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
-    },
     {
       "id": "ML-004",
       "tienda": "Mercado Libre",
@@ -24,7 +12,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_669324-MLM104308198767_012026-AB.webp",
       "url_afiliado": "https://meli.la/2r5hNfN",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-005",
@@ -36,7 +24,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_949553-MLA114026652074_072026-AB.webp",
       "url_afiliado": "https://meli.la/1wGWo2J",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-006",
@@ -48,7 +36,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_986994-MLU74842221772_032024-AB.webp",
       "url_afiliado": "https://meli.la/1ZSeKFB",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-008",
@@ -60,7 +48,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_840235-MLA119602283702_112026-AB.webp",
       "url_afiliado": "https://meli.la/2eC9gM9",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-010",
@@ -72,7 +60,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_893763-MLA99940055393_112025-AB.webp",
       "url_afiliado": "https://meli.la/2R6J2bs",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-011",
@@ -84,19 +72,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_851160-MLA113764587514_072026-AB.webp",
       "url_afiliado": "https://meli.la/2E7vhti",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
-    },
-    {
-      "id": "ML-013",
-      "tienda": "Mercado Libre",
-      "categoria": "Electrónica",
-      "nombre": "Barra de sonido 280 W con 4 bocinas, Bluetooth y HDMI ARC",
-      "precio": 699.63,
-      "precio_antes": 1272,
-      "comision_pct": 14,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_842378-MLA113643366235_062026-AB.webp",
-      "url_afiliado": "https://meli.la/2wpZPsA",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-001",
@@ -107,7 +83,7 @@
       "precio_antes": 1610,
       "imagen": "https://m.media-amazon.com/images/I/71bHiUVLHTL._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0DKXYK5V8",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-002",
@@ -118,18 +94,17 @@
       "precio_antes": 5499,
       "imagen": "https://m.media-amazon.com/images/I/51Herj0azAL._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0G45GJK5V",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-004",
       "tienda": "Amazon",
       "categoria": "Salud",
       "nombre": "Proteína vegetal en polvo Birdman Falcon Protein, vainilla",
-      "precio": 789,
-      "precio_antes": 1049,
+      "precio": 734.3,
       "imagen": "https://m.media-amazon.com/images/I/71E1fnxREIL._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0GM26LYFT",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-005",
@@ -140,7 +115,7 @@
       "precio_antes": 529,
       "imagen": "https://m.media-amazon.com/images/I/71DqoXFJF5L._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0898KTT38",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-102",
@@ -152,20 +127,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_908863-MLM109648816407_032026-AB.webp",
       "url_afiliado": "https://meli.la/1PrEjBD",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
-      "vendidos": "+100"
-    },
-    {
-      "id": "ML-103",
-      "tienda": "Mercado Libre",
-      "categoria": "Cómputo",
-      "nombre": "Laptop 15.6\" Intel Core i3, 16 GB RAM, 2 TB SSD, Windows 11",
-      "precio": 5736,
-      "precio_antes": 6911,
-      "comision_pct": 14,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_757410-MLM110413597663_042026-AB.webp",
-      "url_afiliado": "https://meli.la/1JrGnwv",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+100"
     },
     {
@@ -173,12 +135,12 @@
       "tienda": "Mercado Libre",
       "categoria": "Cómputo",
       "nombre": "Power bank Anker 25,000 mAh 165 W para laptop y celular · precio con cupón",
-      "precio": 1374,
+      "precio": 1330,
       "precio_antes": 2899,
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_681713-MLA119570130206_112026-AB.webp",
       "url_afiliado": "https://meli.la/2oc8uS6",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-105",
@@ -190,7 +152,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_903498-MLA99505242704_112025-AB.webp",
       "url_afiliado": "https://meli.la/16Sx7VZ",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+5 mil"
     },
     {
@@ -203,7 +165,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_839500-MLA108744690262_032026-AB.webp",
       "url_afiliado": "https://meli.la/2vEXhb7",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+100"
     },
     {
@@ -216,7 +178,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_802947-MLA108801942041_032026-AB.webp",
       "url_afiliado": "https://meli.la/158UNQu",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -229,7 +191,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_662946-MLA99389923310_112025-AB.webp",
       "url_afiliado": "https://meli.la/1gFBZko",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -242,7 +204,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_787036-MLA110677171991_042026-AB.webp",
       "url_afiliado": "https://meli.la/2WUJYZu",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -255,7 +217,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_615175-MLA105810346746_022026-AB.webp",
       "url_afiliado": "https://meli.la/2hWNoYK",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -268,7 +230,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_633900-MLA112487363499_052026-AB.webp",
       "url_afiliado": "https://meli.la/1FNTbd9",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -281,7 +243,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_886989-MLA116808604845_082026-AB.webp",
       "url_afiliado": "https://meli.la/2NXe8xs",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+100"
     },
     {
@@ -294,7 +256,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_658536-MLA105680220633_012026-AB.webp",
       "url_afiliado": "https://meli.la/31J8key",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -307,7 +269,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_954150-MLA115715040804_092026-AB.webp",
       "url_afiliado": "https://meli.la/2DrDXfX",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -320,7 +282,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_925989-MLA121709821499_112026-AB.webp",
       "url_afiliado": "https://meli.la/1GLT45n",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -333,7 +295,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_765673-MLA95934150747_102025-AB.webp",
       "url_afiliado": "https://meli.la/1SUAdSF",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -346,7 +308,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_626437-MLA102581116846_122025-AB.webp",
       "url_afiliado": "https://meli.la/1W7i4nt",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -359,7 +321,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_841970-MLA113072202851_062026-AB.webp",
       "url_afiliado": "https://meli.la/1yWjf5E",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+5 mil"
     },
     {
@@ -372,7 +334,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_623128-MLA112697342770_062026-AB.webp",
       "url_afiliado": "https://meli.la/1mx64Xv",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -385,7 +347,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_761801-MLA115887122006_092026-AB.webp",
       "url_afiliado": "https://meli.la/2ccjSNy",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+500"
     },
     {
@@ -393,12 +355,12 @@
       "tienda": "Mercado Libre",
       "categoria": "Audio",
       "nombre": "Audífonos Vibeadio E11 con cancelación de ruido",
-      "precio": 395.32,
+      "precio": 290.02,
       "precio_antes": 964.2,
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_922730-MLA103661377109_012026-AB.webp",
       "url_afiliado": "https://meli.la/15DA4kq",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -411,7 +373,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_907025-MLA96419860110_102025-AB.webp",
       "url_afiliado": "https://meli.la/2veJJwC",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -424,7 +386,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_955833-MLA109072561601_032026-AB.webp",
       "url_afiliado": "https://meli.la/21YanyR",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -437,7 +399,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_868838-MLA114381982302_082026-AB.webp",
       "url_afiliado": "https://meli.la/2WRnw17",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -450,7 +412,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_655583-MLA99989998391_112025-AB.webp",
       "url_afiliado": "https://meli.la/2g63C2A",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+50 mil"
     },
     {
@@ -463,7 +425,7 @@
       "comision_pct": 39,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_958769-MLA101402501912_122025-AB.webp",
       "url_afiliado": "https://meli.la/1VZ6CPN",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+5 mil"
     },
     {
@@ -476,7 +438,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_726422-MLA110826008180_052026-AB.webp",
       "url_afiliado": "https://meli.la/2q2BYqz",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+100"
     },
     {
@@ -489,7 +451,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_713284-MLA114916364809_072026-AB.webp",
       "url_afiliado": "https://meli.la/1pNBdi9",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -502,7 +464,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_883921-MLA100495865267_122025-AB.webp",
       "url_afiliado": "https://meli.la/2Foroce",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+5 mil"
     },
     {
@@ -515,7 +477,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_812356-MLA99581930018_122025-AB.webp",
       "url_afiliado": "https://meli.la/1oRZrqQ",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -528,7 +490,7 @@
       "comision_pct": 15,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_822842-MLA105254173657_012026-AB.webp",
       "url_afiliado": "https://meli.la/1g3bt5m",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+5 mil"
     },
     {
@@ -541,7 +503,7 @@
       "comision_pct": 15,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_925191-MLA112799948062_072026-AB.webp",
       "url_afiliado": "https://meli.la/1AUBqYv",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -554,7 +516,7 @@
       "comision_pct": 15,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_870037-MLA111053888932_052026-AB.webp",
       "url_afiliado": "https://meli.la/2PFR51E",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+500"
     },
     {
@@ -567,7 +529,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_929264-MLA113081531349_062026-AB.webp",
       "url_afiliado": "https://meli.la/2zRERqD",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+1,000"
     },
     {
@@ -580,7 +542,7 @@
       "comision_pct": 19,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_820809-MLA113080727920_072026-AB.webp",
       "url_afiliado": "https://meli.la/21RVrwQ",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+10 mil"
     },
     {
@@ -593,7 +555,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_942600-MLA99945379683_112025-AB.webp",
       "url_afiliado": "https://meli.la/1sYUHso",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+50 mil"
     },
     {
@@ -606,7 +568,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_998160-MLA96422000501_102025-AB.webp",
       "url_afiliado": "https://meli.la/1naMkcb",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "vendidos": "+5 mil"
     },
     {
@@ -619,19 +581,19 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_745863-MLA121535071811_112026-AB.webp",
       "url_afiliado": "https://meli.la/1vVkZQf",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-145",
       "tienda": "Mercado Libre",
       "categoria": "Negocio",
       "nombre": "Terminal Point Smart 2 para cobrar con tarjeta",
-      "precio": 549,
+      "precio": 429,
       "precio_antes": 1659,
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_734909-MLA112157168202_062026-AB.webp",
       "url_afiliado": "https://meli.la/2ni4DY4",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-146",
@@ -643,7 +605,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_757578-MLA118803055713_102026-AB.webp",
       "url_afiliado": "https://meli.la/26smE6E",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-148",
@@ -655,7 +617,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_694610-MLA97648568378_112025-AB.webp",
       "url_afiliado": "https://meli.la/1dqu7GG",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-149",
@@ -667,7 +629,7 @@
       "comision_pct": 19,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_710029-MLA115726903435_082026-AB.webp",
       "url_afiliado": "https://meli.la/16y7zaW",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-150",
@@ -679,7 +641,7 @@
       "comision_pct": 19,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_772063-MLA108747858278_032026-AB.webp",
       "url_afiliado": "https://meli.la/2t9q7Ut",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-151",
@@ -691,7 +653,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_685700-MLA100044038077_122025-AB.webp",
       "url_afiliado": "https://meli.la/1dFGcfu",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-152",
@@ -703,64 +665,16 @@
       "comision_pct": 18,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_921400-MLM109799689626_042026-AB.webp",
       "url_afiliado": "https://meli.la/2fLDK8N",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
-    },
-    {
-      "id": "ML-153",
-      "tienda": "Mercado Libre",
-      "categoria": "Ropa",
-      "nombre": "Chamarra térmica para hombre con gorro desmontable",
-      "precio": 298,
-      "precio_antes": 498,
-      "comision_pct": 18,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_828168-MLM112973241835_062026-AB.webp",
-      "url_afiliado": "https://meli.la/2T18RjV",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
-    },
-    {
-      "id": "TM-001",
-      "tienda": "Temu",
-      "categoria": "Audio",
-      "nombre": "Audífonos inalámbricos de doble uso, in-ear y con clip",
-      "precio": 162.5,
-      "imagen": "https://img.kwcdn.com/product/open/64f12663d28247bc86bd570fcab54066-goods.jpeg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+1 mil",
-      "url_afiliado": "https://temu.to/k/gekaztqmrw4"
-    },
-    {
-      "id": "TM-002",
-      "tienda": "Temu",
-      "categoria": "Smartwatch",
-      "nombre": "Reloj inteligente con pantalla HD de 2.01\" y modos deportivos",
-      "precio": 100.31,
-      "imagen": "https://img.kwcdn.com/product/fancy/53848fc1-83a3-407b-97c1-b8b81fdd6d1f.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+4 mil",
-      "url_afiliado": "https://temu.to/k/gvr1g4u7ras"
-    },
-    {
-      "id": "TM-003",
-      "tienda": "Temu",
-      "categoria": "Smartwatch",
-      "nombre": "Reloj inteligente unisex con pantalla táctil de 1.83\"",
-      "precio": 100.6,
-      "imagen": "https://img.kwcdn.com/product/fancy/fd2af58b-88f3-477b-bee3-23a6a51c9591.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+2 mil",
-      "url_afiliado": "https://temu.to/k/g5ybclyzz3j"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "TM-004",
       "tienda": "Temu",
       "categoria": "Smartwatch",
       "nombre": "Reloj inteligente para jóvenes con pantalla táctil HD",
-      "precio": 220.92,
+      "precio": 188.69,
       "imagen": "https://img.kwcdn.com/product/fancy/bc8dc34c-7bb7-45d6-9154-17f1239ef363.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "comision_pct": 30,
       "vendidos": "+1 mil",
       "url_afiliado": "https://temu.to/k/g6kprzg5j9b"
@@ -770,9 +684,9 @@
       "tienda": "Temu",
       "categoria": "Smartwatch",
       "nombre": "Reloj inteligente para mujer con llamadas por Bluetooth",
-      "precio": 574.69,
+      "precio": 560.67,
       "imagen": "https://img.kwcdn.com/product/fancy/d45692b9-10a2-4058-af5a-3a7260ed353e.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "comision_pct": 30,
       "vendidos": "+6 mil",
       "url_afiliado": "https://temu.to/k/g11u59itfra"
@@ -784,46 +698,10 @@
       "nombre": "Teclado gamer ATTACK SHARK X68 HE con switches magnéticos",
       "precio": 691.66,
       "imagen": "https://img.kwcdn.com/product/fancy/0cc01677-b905-435a-ac4a-e1990ce910d2.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "comision_pct": 30,
       "vendidos": "+8 mil",
       "url_afiliado": "https://temu.to/k/gyz2s1g8m4m"
-    },
-    {
-      "id": "TM-007",
-      "tienda": "Temu",
-      "categoria": "Cómputo",
-      "nombre": "Teclado mecánico gamer AJAZZ AK820 PRO",
-      "precio": 653,
-      "imagen": "https://img.kwcdn.com/product/open/1d3f2044e8054089b8ca464defe7316a-goods.jpeg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+1 mil",
-      "url_afiliado": "https://temu.to/k/gu0yntvn0fy"
-    },
-    {
-      "id": "TM-008",
-      "tienda": "Temu",
-      "categoria": "Accesorios iPhone",
-      "nombre": "Batería portátil 20,000 mAh con carga rápida PD",
-      "precio": 674.4,
-      "imagen": "https://img.kwcdn.com/product/fancy/494a9886-9b2b-4611-8186-49a059a9d199.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+6 mil",
-      "url_afiliado": "https://temu.to/k/g3elmngm2y8"
-    },
-    {
-      "id": "TM-009",
-      "tienda": "Temu",
-      "categoria": "Audio",
-      "nombre": "Audífonos inalámbricos TWS con clip de doble entrada",
-      "precio": 156.78,
-      "imagen": "https://img.kwcdn.com/product/fancy/f84dd649-c436-45d5-aed0-14e45be87624.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+2 mil",
-      "url_afiliado": "https://temu.to/k/gbom7weau27"
     },
     {
       "id": "TM-010",
@@ -832,46 +710,10 @@
       "nombre": "Audífonos in-ear inalámbricos blancos para deporte",
       "precio": 88.54,
       "imagen": "https://img.kwcdn.com/product/fancy/edcf03ed-0ab6-4726-89c1-e0a54165ec15.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "comision_pct": 30,
       "vendidos": "+12 mil",
       "url_afiliado": "https://temu.to/k/gemxc0f3m1d"
-    },
-    {
-      "id": "TM-011",
-      "tienda": "Temu",
-      "categoria": "Audio",
-      "nombre": "Audífonos TWS intraurales con estuche de carga",
-      "precio": 118.01,
-      "imagen": "https://img.kwcdn.com/product/fancy/c4e005cb-c14e-46bd-93b0-67d26b771d6d.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+10 mil",
-      "url_afiliado": "https://temu.to/k/gs0jehgxcsc"
-    },
-    {
-      "id": "TM-012",
-      "tienda": "Temu",
-      "categoria": "Hogar",
-      "nombre": "Lámpara despertador astronauta con alarma y bocina",
-      "precio": 567.78,
-      "imagen": "https://img.kwcdn.com/product/open/97bf608121ab4d679b74f8061942a511-goods.jpeg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "305",
-      "url_afiliado": "https://temu.to/k/gbl5s6hwyov"
-    },
-    {
-      "id": "TM-013",
-      "tienda": "Temu",
-      "categoria": "Audio",
-      "nombre": "Bocina inalámbrica portátil DESERTCAT con luz RGB",
-      "precio": 249.36,
-      "imagen": "https://img.kwcdn.com/product/fancy/da0d1fcb-3945-4981-9f6c-2dfddf863f91.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "118",
-      "url_afiliado": "https://temu.to/k/gjjucrrii0e"
     },
     {
       "id": "TM-014",
@@ -880,68 +722,20 @@
       "nombre": "Teclado gamer alámbrico ATTACK SHARK X68 HE profesional",
       "precio": 614.07,
       "imagen": "https://img.kwcdn.com/product/fancy/813e02ea-6b2e-4fc8-b90b-6e69e44e5e1b.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "comision_pct": 30,
       "vendidos": "+5 mil",
       "url_afiliado": "https://temu.to/k/gqbojxte0je"
-    },
-    {
-      "id": "TM-015",
-      "tienda": "Temu",
-      "categoria": "Cómputo",
-      "nombre": "Teclado gamer YINDIAO con retroiluminación",
-      "precio": 192.51,
-      "imagen": "https://img.kwcdn.com/product/fancy/fad1b9dc-d266-4b0f-acea-f2ffef76b3a9.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+12 mil",
-      "url_afiliado": "https://temu.to/k/g10ycc7s6bv"
-    },
-    {
-      "id": "TM-016",
-      "tienda": "Temu",
-      "categoria": "Accesorios iPhone",
-      "nombre": "Cargador rápido para coche 6 en 1",
-      "precio": 45.46,
-      "imagen": "https://img.kwcdn.com/product/fancy/973dcaee-7a8e-496e-8305-03289a685d70.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+3 mil",
-      "url_afiliado": "https://temu.to/k/gau77xfcxs6"
-    },
-    {
-      "id": "TM-017",
-      "tienda": "Temu",
-      "categoria": "Accesorios iPhone",
-      "nombre": "Cargador magnético 2 en 1 con soporte para coche",
-      "precio": 121.64,
-      "imagen": "https://img.kwcdn.com/product/fancy/97853e2b-c6b3-4126-bbaa-1abaec62cb22.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+2 mil",
-      "url_afiliado": "https://temu.to/k/ghf33mtk2h2"
-    },
-    {
-      "id": "TM-018",
-      "tienda": "Temu",
-      "categoria": "Accesorios iPhone",
-      "nombre": "Batería externa compacta de 5,000 mAh con entrada USB-C",
-      "precio": 240.51,
-      "imagen": "https://img.kwcdn.com/product/fancy/3834e038-1b4e-4982-b2d6-6161c207841a.jpg",
-      "fecha_consulta": "2026-11-25T11:15-06:00",
-      "comision_pct": 30,
-      "vendidos": "+55 mil",
-      "url_afiliado": "https://temu.to/k/ghl4od8w7nd"
     },
     {
       "id": "AE-009",
       "tienda": "AliExpress",
       "categoria": "Videojuegos",
       "nombre": "Mouse gamer AULA SC800 ligero de 37 g, alámbrico e inalámbrico 2.4G",
-      "precio": 798.99,
+      "precio": 761.29,
       "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S143276a875214cf19914cd08351259a8M.png",
-      "fecha_consulta": "2026-11-26T13:32:43Z",
-      "comision_pct": 7,
+      "fecha_consulta": "2026-11-27T13:45:00Z",
+      "comision_pct": 3,
       "vendidos": "+500",
       "url_afiliado": "https://s.click.aliexpress.com/e/_c3JRnWNT"
     },
@@ -954,7 +748,7 @@
       "precio_antes": 9999,
       "imagen": "https://m.media-amazon.com/images/I/61NEozWBNFL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0CLDJK594",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-007",
@@ -965,7 +759,7 @@
       "precio_antes": 1199,
       "imagen": "https://m.media-amazon.com/images/I/613gYJ9nl8L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0F29J6H1V",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-008",
@@ -976,7 +770,7 @@
       "precio_antes": 4399,
       "imagen": "https://m.media-amazon.com/images/I/71b+0pNeQ1L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0HJ826XDB",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-009",
@@ -987,7 +781,7 @@
       "precio_antes": 1450,
       "imagen": "https://m.media-amazon.com/images/I/81dpgRX8OiL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0DKXY1RMP",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-010",
@@ -998,18 +792,18 @@
       "precio_antes": 699.99,
       "imagen": "https://m.media-amazon.com/images/I/513zYa51IcL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0H15CYWZN",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-011",
       "tienda": "Amazon",
       "categoria": "Hogar",
       "nombre": "Zapatero SONGMICS de 4 niveles, metal, 16 a 20 pares",
-      "precio": 327.01,
+      "precio": 257.01,
       "precio_antes": 654.99,
       "imagen": "https://m.media-amazon.com/images/I/81VrjZprV0L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B07BN959SN",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-012",
@@ -1020,18 +814,7 @@
       "precio_antes": 699,
       "imagen": "https://m.media-amazon.com/images/I/71o7q++uXjL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0GGMWW2C2",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
-    },
-    {
-      "id": "AMZ-013",
-      "tienda": "Amazon",
-      "categoria": "Deportes",
-      "nombre": "Caminadora eléctrica Altera 2 HP con control remoto · precio con cupón de Amazon",
-      "precio": 1630.2,
-      "precio_antes": 2399,
-      "imagen": "https://m.media-amazon.com/images/I/51F8JkeWz0L._AC_SL500_.jpg",
-      "url": "https://www.amazon.com.mx/dp/B0H2BTJSJY",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-014",
@@ -1042,18 +825,18 @@
       "precio_antes": 1299,
       "imagen": "https://m.media-amazon.com/images/I/71G0hsKoqsL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B086M41X6L",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-015",
       "tienda": "Amazon",
       "categoria": "Salud",
       "nombre": "Masajeador de hombros con calor, inalámbrico",
-      "precio": 999.99,
+      "precio": 899.99,
       "precio_antes": 1299.99,
       "imagen": "https://m.media-amazon.com/images/I/71K8ar6wo7L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0BX3X7ZKX",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "AMZ-016",
@@ -1064,7 +847,7 @@
       "precio_antes": 1012.69,
       "imagen": "https://m.media-amazon.com/images/I/716BseoQZxL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0FSKT6HVG",
-      "fecha_consulta": "2026-11-26T13:32:43Z"
+      "fecha_consulta": "2026-11-27T13:45:00Z"
     },
     {
       "id": "ML-154",
@@ -1073,7 +856,7 @@
       "nombre": "Escalera telescópica de aluminio tipo tijera, 16 peldaños, 5 m",
       "precio": 1899,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_974802-MLA120100681284_112026-F.webp",
-      "fecha_consulta": "2026-11-26T13:20",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "precio_antes": 3466,
       "comision_pct": 19,
       "vendidos": "+5 mil",
@@ -1086,7 +869,7 @@
       "nombre": "Chaqueta cortavientos impermeable unisex para montañismo",
       "precio": 298.6,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_938997-MLM108783613021_032026-F-chaqueta-casual-montanismo-cortavientos-e-impermeable-unisex.webp",
-      "fecha_consulta": "2026-11-26T13:20",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "precio_antes": 498,
       "comision_pct": 18,
       "vendidos": "+50 mil",
@@ -1099,7 +882,7 @@
       "nombre": "Guantes de nitrilo sin látex y sin polvo, 500 piezas",
       "precio": 379,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_893229-MLM117898140165_092026-F-guantes-de-nitrilo-libre-de-latex-sin-polvo-azul-negro-500pz.webp",
-      "fecha_consulta": "2026-11-26T13:22",
+      "fecha_consulta": "2026-11-27T13:45:00Z",
       "precio_antes": 599,
       "comision_pct": 19,
       "vendidos": "+100 mil",
@@ -1108,6 +891,105 @@
   ],
   "whatsapp_canal": "",
   "cupones": [
+    {
+      "tienda": "Mercado Libre",
+      "banco": "BBVA",
+      "titulo": "10% de descuento con Tarjeta de Crédito BBVA",
+      "condicion": "Pagando a 6 o 9 meses. Compra mínima $4,500; tope acumulado $500 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 27/11/2026.",
+      "codigo": "BBVABFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/bbva",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "Banamex",
+      "titulo": "10% de descuento con Tarjeta de Crédito Banamex",
+      "condicion": "Pagando a 3 meses. Compra mínima $4,000; tope acumulado $500 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "BNMXBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/banamex",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "Santander",
+      "titulo": "10% de descuento con Tarjeta de Crédito Santander",
+      "condicion": "Pagando a 3, 6, 9 o 12 meses. Compra mínima $3,000; tope acumulado $500 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "SANTBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/santander",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "Banorte",
+      "titulo": "10% de descuento con Tarjeta de Crédito o Débito Banorte",
+      "condicion": "Pago en una sola exhibición. Compra mínima $3,500; tope acumulado $500 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "BNRTBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/banorte",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "American Express",
+      "titulo": "10% de descuento con tarjetas American Express",
+      "condicion": "Una sola exhibición o 3 meses. Compra mínima $5,000; tope acumulado $600 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "AMEXBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/amex",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "HSBC",
+      "titulo": "15% de descuento con Tarjeta de Crédito HSBC",
+      "condicion": "Una sola exhibición o 3 meses. Compra mínima $3,000; tope acumulado $500 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "HSBCBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/hsbc",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "DiDi Card",
+      "titulo": "15% de descuento con Tarjeta de Crédito DiDi",
+      "condicion": "Pago en una sola exhibición. Compra mínima $3,000; tope acumulado $500 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "DIDIBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/didi",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "Afirme",
+      "titulo": "15% de descuento con Tarjeta de Crédito Afirme",
+      "condicion": "Una sola exhibición o 3, 6, 9 y 12 meses. Compra mínima $3,000; tope acumulado $1,000 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "AFRMBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/afirme",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "Mifel",
+      "titulo": "15% de descuento con Tarjeta de Crédito Mifel",
+      "condicion": "Pagando a 3, 6, 9 o 12 meses. Compra mínima $3,500; tope acumulado $1,000 por usuario. Ingresa el cupón al pagar; no acumulable con otros cupones. Vigencia 26 al 30 de noviembre de 2026 o hasta agotar cupones. Verificado 26/11/2026.",
+      "codigo": "MIFEBFY",
+      "url": "https://www.mercadolibre.com.mx/ofertas/mifel",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
+    {
+      "tienda": "Mercado Libre",
+      "banco": "Falabella",
+      "titulo": "15% de cashback con Tarjeta de Crédito Falabella",
+      "condicion": "15% a meses sin intereses o 10% de contado, en estado de cuenta. Compra mínima $1,000; reembolso máximo $1,000. Requiere inscripción con Falabella. Vigencia 20 al 30 de noviembre de 2026. Verificado 26/11/2026.",
+      "url": "https://www.mercadolibre.com.mx/ofertas/falabella",
+      "afiliado": false,
+      "vence": "2026-11-30"
+    },
     {
       "tienda": "Temu",
       "titulo": "30% de descuento o kit de cupones de $1,000",
