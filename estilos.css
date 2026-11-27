@@ -227,3 +227,7 @@ a{color:var(--navy)}
 .hero .hp-top{box-shadow:0 12px 26px rgba(90,20,0,.28)}
 .hero .masc{filter:drop-shadow(0 8px 14px rgba(90,20,0,.35))}
 .btn.ig{background:linear-gradient(90deg,#F26B1D,#E02D2D);color:#fff}
+
+/* Eventos de descuento (27-nov-2026) */
+.eventos{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+.eventos li{background:#fff;border-left:4px solid #f07a28;padding:10px 14px;border-radius:8px}
