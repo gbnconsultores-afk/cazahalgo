@@ -212,3 +212,18 @@ a{color:var(--navy)}
 .hp-top .hp-af{color:var(--gris)}
 @media (max-width:1250px){.hero-promo{grid-template-columns:1fr;max-width:340px}.hp-top{display:none}}
 @media (max-width:900px){.hero-in{flex-wrap:wrap}.hero-promo{max-width:none;width:100%;margin-left:0}}
+
+/* Hero en tonos naranja (Gaba 27-nov-2026) */
+.hero{background:radial-gradient(circle at 88% 30%,#ffb066 0,rgba(255,176,102,0) 45%),linear-gradient(120deg,#E8540F 0%,#F26B1D 45%,#FF8A2B 100%);border-bottom:0}
+.hero .eyebrow{color:#fff;opacity:.95}
+.hero h1{color:#fff;text-shadow:0 2px 0 rgba(14,39,71,.18)}
+.hero h1 span{color:var(--navy);text-shadow:none}
+.hero p{color:#fff7f0}
+.hero .buscar input{border-color:#fff;box-shadow:0 6px 18px rgba(120,40,0,.25)}
+.hero .buscar input:focus{border-color:var(--navy)}
+.hero .datos li{border-color:rgba(255,255,255,.7);box-shadow:0 4px 12px rgba(120,40,0,.15)}
+.hero .hp-cupon{background:linear-gradient(135deg,#B8360A,#8E1B1B);border:2px solid rgba(255,255,255,.85);box-shadow:0 12px 26px rgba(90,20,0,.35)}
+.hero .hp-cupon::before,.hero .hp-cupon::after{background:#F47A2A}
+.hero .hp-top{box-shadow:0 12px 26px rgba(90,20,0,.28)}
+.hero .masc{filter:drop-shadow(0 8px 14px rgba(90,20,0,.35))}
+.btn.ig{background:linear-gradient(90deg,#F26B1D,#E02D2D);color:#fff}
