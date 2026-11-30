@@ -231,3 +231,27 @@ a{color:var(--navy)}
 /* Eventos de descuento (27-nov-2026) */
 .eventos{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
 .eventos li{background:#fff;border-left:4px solid #f07a28;padding:10px 14px;border-radius:8px}
+
+/* Barra fija de redes (30/11/2026) */
+.redes-fija{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.rf-tit{writing-mode:vertical-rl;transform:rotate(180deg);background:var(--naranja);padding:12px 15px;border-radius:0 12px 12px 0;box-shadow:-3px 4px 14px rgba(14,39,71,.25);font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.rf{display:flex;align-items:center;justify-content:flex-start;gap:10px;height:50px;width:50px;overflow:hidden;white-space:nowrap;padding:0 12px;border-radius:12px 0 0 12px;color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:width .2s ease,background .2s}
+.rf svg{flex:0 0 24px;width:24px;height:24px}
+.rf small{font-weight:600;opacity:.85}
+.rf span{display:none}
+.rf:hover,.rf:focus-visible{width:auto;outline:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.rf:hover span,.rf:focus-visible span{display:inline}
+.rf:hover svg{transform:scale(1.1)}
+.rf-fb{background:var(--navy)}.rf-ig{background:#7a2fb8}.rf-tt{background:#111}
+.rf{box-shadow:-3px 4px 14px rgba(14,39,71,.25)}.rf-wa{background:var(--verde)}
+.rf[aria-disabled="true"]{cursor:default;filter:saturate(.75)}
+.btn.tt{background:#111;color:#fff}
+@media (max-width:760px){
+  .redes-fija{background:var(--naranja);box-shadow:0 -4px 18px rgba(14,39,71,.25);top:auto;bottom:0;left:0;right:0;transform:none;flex-direction:row;justify-content:space-around;align-items:center;padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-radius:14px 14px 0 0;gap:4px}
+  .rf-tit{display:none}
+  .rf,.rf:hover,.rf:focus-visible{width:auto;flex:1;justify-content:center;border-radius:10px;height:44px;padding:0 6px;font-size:12px;gap:6px}
+  .rf small{display:none}
+  .rf span{display:inline}
+  body{padding-bottom:64px}
+  .toast{bottom:76px}
+}

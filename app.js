@@ -37,7 +37,7 @@
   const ahorroTot = ofertas.reduce((s, o) => s + o.ahorro, 0);
   const mx = Math.max(0, ...ofertas.map((o) => o.pct));
   $('#datos').innerHTML = `<li><b>${ofertas.length}</b> ofertas vigentes</li><li><b>${tiendas.length - 1}</b> tiendas</li><li>hasta <b>-${mx}%</b></li><li><b>${fmt(Math.round(ahorroTot))}</b> de ahorro sumado</li>`;
-  if (data.whatsapp_canal && seguro(data.whatsapp_canal)) { const w = $('#waCanal'); w.href = seguro(data.whatsapp_canal); w.hidden = false; }
+  if (data.whatsapp_canal && seguro(data.whatsapp_canal)) { const w = $('#waCanal'); w.href = seguro(data.whatsapp_canal); w.hidden = false; const f = $('#waFija'); if (f) { f.href = seguro(data.whatsapp_canal); f.target = '_blank'; f.rel = 'noopener'; f.removeAttribute('aria-disabled'); f.title = 'Canal de WhatsApp'; const sm = f.querySelector('small'); if (sm) sm.remove(); } }
 
   function nivel(p) { return p >= 50 ? ['n3', 'Oferta brutal'] : p >= 30 ? ['n2', 'Muy buena'] : p >= 10 ? ['n1', 'Buena'] : null; }
   function tarjeta(o) {
@@ -154,3 +154,5 @@
   pintar();
   if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView({ block: 'center' }); }
 })();
+
+document.getElementById('waFija')?.addEventListener('click', (e) => { if (e.currentTarget.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
