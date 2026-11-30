@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T15:13:17Z",
+  "actualizado": "2026-11-30T13:34:15Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -12,7 +12,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_669324-MLM104308198767_012026-AB.webp",
       "url_afiliado": "https://meli.la/2r5hNfN",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-005",
@@ -24,7 +24,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_949553-MLA114026652074_072026-AB.webp",
       "url_afiliado": "https://meli.la/1wGWo2J",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-008",
@@ -36,7 +36,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_840235-MLA119602283702_112026-AB.webp",
       "url_afiliado": "https://meli.la/2eC9gM9",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-010",
@@ -48,7 +48,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_893763-MLA99940055393_112025-AB.webp",
       "url_afiliado": "https://meli.la/2R6J2bs",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-011",
@@ -60,18 +60,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_851160-MLA113764587514_072026-AB.webp",
       "url_afiliado": "https://meli.la/2E7vhti",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
-    },
-    {
-      "id": "AMZ-001",
-      "tienda": "Amazon",
-      "categoria": "Cocina",
-      "nombre": "Freidora de aire digital Oster 6 L, 10 programas, DiamondForce",
-      "precio": 1049,
-      "precio_antes": 1610,
-      "imagen": "https://m.media-amazon.com/images/I/71bHiUVLHTL._AC_SF226,226_QL85_.jpg",
-      "url": "https://www.amazon.com.mx/dp/B0DKXYK5V8",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-002",
@@ -82,7 +71,7 @@
       "precio_antes": 5499,
       "imagen": "https://m.media-amazon.com/images/I/51Herj0azAL._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0G45GJK5V",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-004",
@@ -92,7 +81,7 @@
       "precio": 734.3,
       "imagen": "https://m.media-amazon.com/images/I/71E1fnxREIL._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0GM26LYFT",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-005",
@@ -103,19 +92,7 @@
       "precio_antes": 529,
       "imagen": "https://m.media-amazon.com/images/I/71DqoXFJF5L._AC_SF226,226_QL85_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0898KTT38",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
-    },
-    {
-      "id": "ML-104",
-      "tienda": "Mercado Libre",
-      "categoria": "Cómputo",
-      "nombre": "Power bank Anker 25,000 mAh 165 W para laptop y celular · precio con cupón",
-      "precio": 1330,
-      "precio_antes": 2899,
-      "comision_pct": 9,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_681713-MLA119570130206_112026-AB.webp",
-      "url_afiliado": "https://meli.la/2oc8uS6",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-105",
@@ -127,7 +104,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_903498-MLA99505242704_112025-AB.webp",
       "url_afiliado": "https://meli.la/16Sx7VZ",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+5 mil"
     },
     {
@@ -140,7 +117,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_839500-MLA108744690262_032026-AB.webp",
       "url_afiliado": "https://meli.la/2vEXhb7",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+100"
     },
     {
@@ -153,7 +130,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_802947-MLA108801942041_032026-AB.webp",
       "url_afiliado": "https://meli.la/158UNQu",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -166,7 +143,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_662946-MLA99389923310_112025-AB.webp",
       "url_afiliado": "https://meli.la/1gFBZko",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+10 mil"
     },
     {
@@ -179,7 +156,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_787036-MLA110677171991_042026-AB.webp",
       "url_afiliado": "https://meli.la/2WUJYZu",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -192,7 +169,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_615175-MLA105810346746_022026-AB.webp",
       "url_afiliado": "https://meli.la/2hWNoYK",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+10 mil"
     },
     {
@@ -205,7 +182,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_633900-MLA112487363499_052026-AB.webp",
       "url_afiliado": "https://meli.la/1FNTbd9",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -218,7 +195,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_886989-MLA116808604845_082026-AB.webp",
       "url_afiliado": "https://meli.la/2NXe8xs",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+100"
     },
     {
@@ -231,7 +208,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_954150-MLA115715040804_092026-AB.webp",
       "url_afiliado": "https://meli.la/2DrDXfX",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -244,20 +221,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_925989-MLA121709821499_112026-AB.webp",
       "url_afiliado": "https://meli.la/1GLT45n",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
-      "vendidos": "+1,000"
-    },
-    {
-      "id": "ML-118",
-      "tienda": "Mercado Libre",
-      "categoria": "Videojuegos",
-      "nombre": "Kit de 36 accesorios con funda para Nintendo Switch",
-      "precio": 374.08,
-      "precio_antes": 600,
-      "comision_pct": 9,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_765673-MLA95934150747_102025-AB.webp",
-      "url_afiliado": "https://meli.la/1SUAdSF",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -270,7 +234,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_626437-MLA102581116846_122025-AB.webp",
       "url_afiliado": "https://meli.la/1W7i4nt",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -283,7 +247,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_841970-MLA113072202851_062026-AB.webp",
       "url_afiliado": "https://meli.la/1yWjf5E",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+5 mil"
     },
     {
@@ -296,7 +260,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_761801-MLA115887122006_092026-AB.webp",
       "url_afiliado": "https://meli.la/2ccjSNy",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+500"
     },
     {
@@ -309,7 +273,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_907025-MLA96419860110_102025-AB.webp",
       "url_afiliado": "https://meli.la/2veJJwC",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+10 mil"
     },
     {
@@ -322,7 +286,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_955833-MLA109072561601_032026-AB.webp",
       "url_afiliado": "https://meli.la/21YanyR",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -335,7 +299,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_655583-MLA99989998391_112025-AB.webp",
       "url_afiliado": "https://meli.la/2g63C2A",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+50 mil"
     },
     {
@@ -348,7 +312,7 @@
       "comision_pct": 39,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_958769-MLA101402501912_122025-AB.webp",
       "url_afiliado": "https://meli.la/1VZ6CPN",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+5 mil"
     },
     {
@@ -361,7 +325,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_726422-MLA110826008180_052026-AB.webp",
       "url_afiliado": "https://meli.la/2q2BYqz",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+100"
     },
     {
@@ -374,7 +338,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_883921-MLA100495865267_122025-AB.webp",
       "url_afiliado": "https://meli.la/2Foroce",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+5 mil"
     },
     {
@@ -387,7 +351,7 @@
       "comision_pct": 15,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_822842-MLA105254173657_012026-AB.webp",
       "url_afiliado": "https://meli.la/1g3bt5m",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+5 mil"
     },
     {
@@ -400,7 +364,7 @@
       "comision_pct": 15,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_925191-MLA112799948062_072026-AB.webp",
       "url_afiliado": "https://meli.la/1AUBqYv",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -413,7 +377,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_929264-MLA113081531349_062026-AB.webp",
       "url_afiliado": "https://meli.la/2zRERqD",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+1,000"
     },
     {
@@ -426,7 +390,7 @@
       "comision_pct": 19,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_820809-MLA113080727920_072026-AB.webp",
       "url_afiliado": "https://meli.la/21RVrwQ",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+10 mil"
     },
     {
@@ -434,12 +398,12 @@
       "tienda": "Mercado Libre",
       "categoria": "Smartwatch",
       "nombre": "Smartwatch Iowodo BVR50 1.85\" con llamadas Bluetooth",
-      "precio": 387,
+      "precio": 386,
       "precio_antes": 739.18,
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_942600-MLA99945379683_112025-AB.webp",
       "url_afiliado": "https://meli.la/1sYUHso",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+50 mil"
     },
     {
@@ -452,32 +416,20 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_998160-MLA96422000501_102025-AB.webp",
       "url_afiliado": "https://meli.la/1naMkcb",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "vendidos": "+5 mil"
-    },
-    {
-      "id": "ML-145",
-      "tienda": "Mercado Libre",
-      "categoria": "Negocio",
-      "nombre": "Terminal Point Smart 2 para cobrar con tarjeta",
-      "precio": 429,
-      "precio_antes": 1659,
-      "comision_pct": 14,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_734909-MLA112157168202_062026-AB.webp",
-      "url_afiliado": "https://meli.la/2ni4DY4",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
     },
     {
       "id": "ML-146",
       "tienda": "Mercado Libre",
       "categoria": "Cocina",
       "nombre": "Juego de 24 recipientes herméticos para cocina",
-      "precio": 349,
+      "precio": 279,
       "precio_antes": 699,
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_757578-MLA118803055713_102026-AB.webp",
       "url_afiliado": "https://meli.la/26smE6E",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-148",
@@ -489,7 +441,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_694610-MLA97648568378_112025-AB.webp",
       "url_afiliado": "https://meli.la/1dqu7GG",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-149",
@@ -501,19 +453,19 @@
       "comision_pct": 19,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_710029-MLA115726903435_082026-AB.webp",
       "url_afiliado": "https://meli.la/16y7zaW",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-150",
       "tienda": "Mercado Libre",
       "categoria": "Deportes",
       "nombre": "Casa de campaña impermeable para 3-4 personas",
-      "precio": 459,
+      "precio": 449.46,
       "precio_antes": 993.5,
       "comision_pct": 19,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_772063-MLA108747858278_032026-AB.webp",
       "url_afiliado": "https://meli.la/2t9q7Ut",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-151",
@@ -525,7 +477,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_685700-MLA100044038077_122025-AB.webp",
       "url_afiliado": "https://meli.la/1dFGcfu",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-152",
@@ -537,19 +489,7 @@
       "comision_pct": 18,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_921400-MLM109799689626_042026-AB.webp",
       "url_afiliado": "https://meli.la/2fLDK8N",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
-    },
-    {
-      "id": "TM-005",
-      "tienda": "Temu",
-      "categoria": "Smartwatch",
-      "nombre": "Reloj inteligente para mujer con llamadas por Bluetooth",
-      "precio": 454.15,
-      "imagen": "https://img.kwcdn.com/product/fancy/d45692b9-10a2-4058-af5a-3a7260ed353e.jpg",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
-      "comision_pct": 30,
-      "vendidos": "+6 mil",
-      "url_afiliado": "https://temu.to/k/g11u59itfra"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "TM-014",
@@ -558,7 +498,7 @@
       "nombre": "Teclado gamer alámbrico ATTACK SHARK X68 HE profesional",
       "precio": 614.07,
       "imagen": "https://img.kwcdn.com/product/fancy/813e02ea-6b2e-4fc8-b90b-6e69e44e5e1b.jpg",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "comision_pct": 30,
       "vendidos": "+5 mil",
       "url_afiliado": "https://temu.to/k/gqbojxte0je"
@@ -572,7 +512,7 @@
       "precio_antes": 9999,
       "imagen": "https://m.media-amazon.com/images/I/61NEozWBNFL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0CLDJK594",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-007",
@@ -583,7 +523,7 @@
       "precio_antes": 1199,
       "imagen": "https://m.media-amazon.com/images/I/613gYJ9nl8L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0F29J6H1V",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-008",
@@ -594,7 +534,7 @@
       "precio_antes": 4399,
       "imagen": "https://m.media-amazon.com/images/I/71b+0pNeQ1L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0HJ826XDB",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-009",
@@ -605,7 +545,7 @@
       "precio_antes": 1450,
       "imagen": "https://m.media-amazon.com/images/I/81dpgRX8OiL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0DKXY1RMP",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-010",
@@ -616,7 +556,7 @@
       "precio_antes": 699.99,
       "imagen": "https://m.media-amazon.com/images/I/513zYa51IcL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0H15CYWZN",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-011",
@@ -627,7 +567,7 @@
       "precio_antes": 654.99,
       "imagen": "https://m.media-amazon.com/images/I/81VrjZprV0L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B07BN959SN",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-012",
@@ -638,7 +578,7 @@
       "precio_antes": 699,
       "imagen": "https://m.media-amazon.com/images/I/71o7q++uXjL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0GGMWW2C2",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-014",
@@ -649,7 +589,7 @@
       "precio_antes": 1299,
       "imagen": "https://m.media-amazon.com/images/I/71G0hsKoqsL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B086M41X6L",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-015",
@@ -660,7 +600,7 @@
       "precio_antes": 1299.99,
       "imagen": "https://m.media-amazon.com/images/I/71K8ar6wo7L._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0BX3X7ZKX",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "AMZ-016",
@@ -671,7 +611,7 @@
       "precio_antes": 1012.69,
       "imagen": "https://m.media-amazon.com/images/I/716BseoQZxL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.mx/dp/B0FSKT6HVG",
-      "fecha_consulta": "2026-11-29T14:50:00Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "ML-154",
@@ -680,7 +620,7 @@
       "nombre": "Escalera telescópica de aluminio tipo tijera, 16 peldaños, 5 m",
       "precio": 1899,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_974802-MLA120100681284_112026-F.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 3466,
       "comision_pct": 19,
       "vendidos": "+5 mil",
@@ -693,7 +633,7 @@
       "nombre": "Chaqueta cortavientos impermeable unisex para montañismo",
       "precio": 298.6,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_938997-MLM108783613021_032026-F-chaqueta-casual-montanismo-cortavientos-e-impermeable-unisex.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 498,
       "comision_pct": 18,
       "vendidos": "+50 mil",
@@ -704,9 +644,9 @@
       "tienda": "Mercado Libre",
       "categoria": "Hogar",
       "nombre": "Guantes de nitrilo sin látex y sin polvo, 500 piezas",
-      "precio": 379,
+      "precio": 369,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_893229-MLM117898140165_092026-F-guantes-de-nitrilo-libre-de-latex-sin-polvo-azul-negro-500pz.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 599,
       "comision_pct": 19,
       "vendidos": "+100 mil",
@@ -719,7 +659,7 @@
       "nombre": "Horno freidora de aire 12 L multifuncional Hukën MasterChef, negro",
       "precio": 1609,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_617816-MLA99510364590_112025-O.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 3999,
       "comision_pct": 17,
       "vendidos": "+10 mil",
@@ -732,24 +672,11 @@
       "nombre": "Kit de taladro inalámbrico Pinchan 2000 RPM con batería, cargador y luz LED",
       "precio": 208.21,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_673472-MLA113181518332_072026-O.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 984,
       "comision_pct": 14,
       "vendidos": "+50 mil",
       "url_afiliado": "https://meli.la/2YffgiF"
-    },
-    {
-      "id": "ML-159",
-      "tienda": "Mercado Libre",
-      "categoria": "Cocina",
-      "nombre": "Juego de 3 sartenes antiadherentes 22/24/26 cm para gas, inducción y vitrocerámica",
-      "precio": 385,
-      "imagen": "https://http2.mlstatic.com/D_NQ_NP_760048-MLA120507440079_102026-O.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
-      "precio_antes": 999,
-      "comision_pct": 14,
-      "vendidos": "+1000",
-      "url_afiliado": "https://meli.la/22XZnq7"
     },
     {
       "id": "ML-160",
@@ -758,7 +685,7 @@
       "nombre": "Freidora de aire digital SIGNA 5 L con ventana transparente",
       "precio": 799,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_636557-MLA105118617199_012026-O.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 1999,
       "comision_pct": 9,
       "vendidos": "+5 mil",
@@ -771,7 +698,7 @@
       "nombre": "Freidora de aire horno de convección 12 L MasterChef Hukën, acero inoxidable",
       "precio": 2127,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_632183-MLA99872600675_112025-O.webp",
-      "fecha_consulta": "2026-11-29T14:50:00Z",
+      "fecha_consulta": "2026-11-30T13:34:15Z",
       "precio_antes": 4299,
       "comision_pct": 17,
       "vendidos": "+1000",
@@ -786,29 +713,7 @@
       "precio_antes": 160.13,
       "imagen": "https://img.ltwebstatic.com/images3_spmp/2024/09/18/f1/1726647171fb6c16c8c4c76ff96be0e9ba51a13e53_thumbnail_405x552.jpg",
       "url": "https://www.shein.com.mx/x-p-43042969.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-002",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Chaqueta cortavientos casual para hombre Manfinity",
-      "precio": 591.6,
-      "precio_antes": 966.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/pi/2025/11/30/fe/17644745727d5c0a9a31bd206ece328495710aa419_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-46928881.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-003",
-      "tienda": "Shein",
-      "categoria": "Zapatos",
-      "nombre": "Zapatos impermeables cálidos de terciopelo",
-      "precio": 297.48,
-      "precio_antes": 571.0,
-      "imagen": "https://img.ltwebstatic.com/images3_spmp/2024/11/12/f3/1731392339dfc5f46bff5dfefcb258d134f745c9b3_square_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-47345700.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "SH-004",
@@ -819,84 +724,18 @@
       "precio_antes": 395.0,
       "imagen": "https://img.ltwebstatic.com/images3_spmp/2025/02/13/8c/1739436667f4e650757181904c268cf79a964edd81_thumbnail_405x552.jpg",
       "url": "https://www.shein.com.mx/x-p-56790528.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-005",
-      "tienda": "Shein",
-      "categoria": "Belleza",
-      "nombre": "Cortaúñas profesional de acero inoxidable",
-      "precio": 54.51,
-      "precio_antes": 89.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/19/67/1768810091fd0d3ecb060fabb148f8f49f5d9f6a28_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-73688898.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-006",
-      "tienda": "Shein",
-      "categoria": "Hogar",
-      "nombre": "Cubiertas impermeables antideslizantes para zapatos",
-      "precio": 56.09,
-      "precio_antes": 90.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/21/3f/17478153457147d41af2d0c8ba86d45e52a1443400_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-85068119.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-007",
-      "tienda": "Shein",
-      "categoria": "Hogar",
-      "nombre": "Set de 8 organizadores de equipaje para viaje",
-      "precio": 106.65,
-      "precio_antes": 172.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/15/3e/1747275905bee00ca82bfc0cc58e15b3fd6943846d_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-101620158.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-008",
-      "tienda": "Shein",
-      "categoria": "Hogar",
-      "nombre": "Luces solares para jardín · precio desde",
-      "precio": 54.27,
-      "precio_antes": 87.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/04/26/aa/1777217076c3b4b0c46f724203f3203de1e63dc3e8_square_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-105937126.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-009",
-      "tienda": "Shein",
-      "categoria": "Hogar",
-      "nombre": "Set de 352 pegatinas de estrellas",
-      "precio": 22.91,
-      "precio_antes": 38.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/20/1f/1768873615f828ab287a0587031824e54299e8436e_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-106039519.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-010",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Set de 2 tops térmicos con forro para mujer",
-      "precio": 308.89,
-      "precio_antes": 507.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2025/11/01/27/17619631674d6091abad5461150d15ba9ac61f6c39_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-120637346.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "SH-011",
       "tienda": "Shein",
       "categoria": "Ropa",
       "nombre": "Medias afelpadas térmicas para mujer",
-      "precio": 95.69,
+      "precio": 93.2,
       "precio_antes": 177.0,
       "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2025/08/14/e4/1755111649c5e399c5e98957e189a419a2dc144991_thumbnail_405x552.jpg",
       "url": "https://www.shein.com.mx/x-p-154223350.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "SH-012",
@@ -907,7 +746,7 @@
       "precio_antes": 306.9,
       "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/01/7c/17802844310204ef5c8ef16cb04db77ea465c11ac5_thumbnail_405x552.jpg",
       "url": "https://www.shein.com.mx/x-p-162037943.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "SH-013",
@@ -918,161 +757,7 @@
       "precio_antes": 955.0,
       "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2025/08/26/48/1756193090cf0ea790d9e28ea3dc2cce235533c387_thumbnail_405x552.jpg",
       "url": "https://www.shein.com.mx/x-p-170536169.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-014",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Set de 3 camisetas de manga larga INAWLY",
-      "precio": 406.06,
-      "precio_antes": 684.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/pi/2025/09/24/79/175868298827e8fc93422722fc90b4252fe86fadd6_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-193037289.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-015",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Suéter de punto con cuello alto Franclia",
-      "precio": 358.66,
-      "precio_antes": 620.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/dps/PS2026111817709/045ffb083660714b2bead8da48f4aca3e1a8ac9ce23f4e286e5360c1341b9edb_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-231614490.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-016",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Blusa elegante SHEIN X ITS MICH",
-      "precio": 218.04,
-      "precio_antes": 367.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/pi/2025/12/29/a7/176700904879e4bec59fa34618a7c0b81e13fe2978_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-252275430.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-017",
-      "tienda": "Shein",
-      "categoria": "Electrónica",
-      "nombre": "Cámara de tablero panorámica 360°",
-      "precio": 526.5,
-      "precio_antes": 866.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/14/ba/1789364811a529f134a0dea9b9e4168af43a60acf7_square_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-262279665.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-018",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Pantalón acampanado de cintura alta",
-      "precio": 237.0,
-      "precio_antes": 395.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/09/46/1786261693997dadcfae0683162f49e58fa7d85720_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-282529240.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-019",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Pants casual de pierna recta",
-      "precio": 218.83,
-      "precio_antes": 365.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/07/3b/17887917883b494ce3276db0c90f7838ee09ea9dd1_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-283844408.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-020",
-      "tienda": "Shein",
-      "categoria": "Electrónica",
-      "nombre": "Base de carga inalámbrica para celular y reloj",
-      "precio": 267.3,
-      "precio_antes": 424.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/03/6f/1767406807e16b554d49f11546e4440d3ab51f3768_square_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-359331062.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-021",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Chaleco de punto sin mangas",
-      "precio": 280.45,
-      "precio_antes": 484.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/01/02/1772358772a593814d6abbb16d0b2962691ec3af45_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-382896473.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-022",
-      "tienda": "Shein",
-      "categoria": "Deportes",
-      "nombre": "Set de 3 camisetas deportivas de secado rápido",
-      "precio": 259.91,
-      "precio_antes": 471.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/05/05/e9/1777964710ecaef30460ec0f78672f7c9ab12878b2_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-424782194.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-023",
-      "tienda": "Shein",
-      "categoria": "Hogar",
-      "nombre": "4 luces LED solares para pared",
-      "precio": 86.67,
-      "precio_antes": 140.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/05/15/19/1778824486e51a749813d9e9072060bfc8342dcfed_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-428505791.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-024",
-      "tienda": "Shein",
-      "categoria": "Hogar",
-      "nombre": "Zapatero de metal de 4 a 9 niveles · precio desde",
-      "precio": 145.16,
-      "precio_antes": 453.63,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/01/40/17802790314e802dd92f2a441c2b503db7c8b5a3df_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-441670516.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-025",
-      "tienda": "Shein",
-      "categoria": "Deportes",
-      "nombre": "Pantalón de yoga de cintura alta",
-      "precio": 211.72,
-      "precio_antes": 353.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/11/31/1786447838bb7257c61a39475d3fa6eb2a0c17e9fd_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-454736620.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-026",
-      "tienda": "Shein",
-      "categoria": "Electrónica",
-      "nombre": "Soplador de aire comprimido portátil",
-      "precio": 130.41,
-      "precio_antes": 221.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/12/45/1791811340e3e78fd4875f9be9333ad242a54b7d97_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-466498925.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-027",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Chaqueta de entretiempo para mujer",
-      "precio": 332.59,
-      "precio_antes": 581.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/06/7b/1780728575221fc1b95ef3c4c5479f884ba9e9b012_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-503666323.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "SH-028",
@@ -1083,18 +768,7 @@
       "precio_antes": 751.0,
       "imagen": "https://img.ltwebstatic.com/v4/j/pi/2026/06/26/40/17824412175e4385fdc434ac9e41627598bd09d3d0_thumbnail_405x552.jpg",
       "url": "https://www.shein.com.mx/x-p-513854889.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-029",
-      "tienda": "Shein",
-      "categoria": "Deportes",
-      "nombre": "Shorts deportivos para hombre",
-      "precio": 136.85,
-      "precio_antes": 221.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/07/06/6e/1783335804981f7e59dd78cea5e7e4dec3ea8eee5e_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-516544517.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     },
     {
       "id": "SH-030",
@@ -1105,150 +779,7 @@
       "precio_antes": 359.0,
       "imagen": "https://img.ltwebstatic.com/v4/p/pi/2026/06/30/3c/1782787116c51528b63d6e5289969f6d71f663f4ac_thumbnail_405x552.png",
       "url": "https://www.shein.com.mx/x-p-516713574.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-031",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Playera para hombre Impala",
-      "precio": 48.95,
-      "precio_antes": 89.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/07/10/17/1783672650990d7f5670b0b73dbb95470bf55b1caf_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-524418861.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-032",
-      "tienda": "Shein",
-      "categoria": "Deportes",
-      "nombre": "Set de 3 pantalones de yoga",
-      "precio": 583.02,
-      "precio_antes": 957.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/07/22/3c/1784685078bbf2dc7320306f52d747a0dc0875b574_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-530434376.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-033",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Pantalón largo de pierna recta",
-      "precio": 250.43,
-      "precio_antes": 450.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/07/24/49/17848792540d68482a9f38d2c52a75a6154ee6bb6b_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-541099067.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-034",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Set de 2 tops halter para mujer",
-      "precio": 163.53,
-      "precio_antes": 275.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/dps/PS2026101324161/81066f53fc4927a4ae8edcc947aa24f072cfe5cf60545ff2e51efd13a7ca6a60_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-556716178.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-035",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Suéter de manga larga con cuello polo para hombre",
-      "precio": 280.45,
-      "precio_antes": 505.0,
-      "imagen": "https://img.ltwebstatic.com/v4/p/spmp/2026/10/10/37/17916370229c460415ba80dcededb83a34f69eb017_thumbnail_405x552.png",
-      "url": "https://www.shein.com.mx/x-p-557232272.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-036",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Suéter de punto holgado con capucha",
-      "precio": 440.03,
-      "precio_antes": 760.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/16/11/17921462582cc6e19819aafe570d7ecbebaa395cc2_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-563829612.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-037",
-      "tienda": "Shein",
-      "categoria": "Belleza",
-      "nombre": "Labial mate de terciopelo",
-      "precio": 38.71,
-      "precio_antes": 63.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/07/30/1788751507ba9a2ebb06951843fa5ff9819d52b137_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-566133948.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-038",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Chaqueta de cuello alto para hombre",
-      "precio": 467.68,
-      "precio_antes": 841.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/11/17/8a/17949065722fb36a48300c839d40a37aeb65bdd6e5_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-567692555.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-039",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Sudadera de rayas con solapa para mujer",
-      "precio": 300.2,
-      "precio_antes": 510.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/dps/PS2026110418214/bf9771d349cf5b465cff1c216e84894dd791a9bda1670721169f823a3eea7f73_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-567815022.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-040",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Chaqueta cortavientos con capucha para hombre",
-      "precio": 257.54,
-      "precio_antes": 775.23,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/11/02/88/17936269983a3764b9dc6dd30140fec47d87d0498d_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-570233144.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-041",
-      "tienda": "Shein",
-      "categoria": "Deportes",
-      "nombre": "Pantalón deportivo casual",
-      "precio": 183.28,
-      "precio_antes": 300.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/29/08/1793250529ae5661949026fa1597d69138afe40068_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-570934301.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-042",
-      "tienda": "Shein",
-      "categoria": "Belleza",
-      "nombre": "Clips para el cabello · precio desde",
-      "precio": 18.17,
-      "precio_antes": 30.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/10/3b/1791608428b9017cb2a2c4e4e06b1e004027a00eb2_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-572500979.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
-    },
-    {
-      "id": "SH-043",
-      "tienda": "Shein",
-      "categoria": "Ropa",
-      "nombre": "Pants anchos con patchwork",
-      "precio": 236.21,
-      "precio_antes": 387.0,
-      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/28/46/179317633376a29caaf23389951a25441df4217f9f_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-575803751.html",
-      "fecha_consulta": "2026-11-29T15:13:17Z"
+      "fecha_consulta": "2026-11-30T13:34:15Z"
     }
   ],
   "whatsapp_canal": "",
