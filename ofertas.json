@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T13:37:55.668Z",
+  "actualizado": "2026-12-01T14:19:15.839Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -1487,15 +1487,15 @@
     {
       "id": "AE-005",
       "tienda": "AliExpress",
-      "categoria": "Cómputo",
+      "categoria": "Computación",
       "nombre": "Ratón inalámbrico INPHIC F1 2.4G recargable 500 mAh ergonómico",
       "precio": 168.75,
       "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S8dc43ad747264cceae54da0b701d6bddI.jpg",
-      "fecha_consulta": "2026-12-01T13:37:55Z",
+      "fecha_consulta": "2026-12-01T08:18",
       "precio_antes": 202.2,
       "comision_pct": 3,
-      "vendidos": "+700 pedidos",
-      "url_afiliado": "https://s.click.aliexpress.com/e/_c3d0BfPJ"
+      "vendidos": "700+ vendidos",
+      "url_afiliado": "https://s.click.aliexpress.com/e/_c3knU8A1"
     },
     {
       "id": "AE-006",
@@ -2654,6 +2654,57 @@
       "comision_pct": 30,
       "vendidos": "+1.7K ventas",
       "url_afiliado": "https://temu.to/k/gdyrvrgxw29"
+    },
+    {
+      "id": "ML-169",
+      "tienda": "Mercado Libre",
+      "categoria": "Cocina",
+      "nombre": "Juego de 3 sartenes de hierro fundido antiadherente",
+      "precio": 279,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_782712-MLA120509934172_112026-AB.webp",
+      "fecha_consulta": "2026-12-01T08:18",
+      "precio_antes": 599,
+      "comision_pct": 19,
+      "vendidos": "+10mil vendidos",
+      "url_afiliado": "https://meli.la/1PQqk6B"
+    },
+    {
+      "id": "ML-170",
+      "tienda": "Mercado Libre",
+      "categoria": "Cocina",
+      "nombre": "Recipientes herméticos de almacenamiento de cocina 12 piezas",
+      "precio": 198,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_778976-MLA111876334416_062026-AB.webp",
+      "fecha_consulta": "2026-12-01T08:18",
+      "precio_antes": 498,
+      "comision_pct": 14,
+      "vendidos": "+50mil vendidos",
+      "url_afiliado": "https://meli.la/2o1pDeR"
+    },
+    {
+      "id": "ML-171",
+      "tienda": "Mercado Libre",
+      "categoria": "Herramientas",
+      "nombre": "Kit de taladro inalámbrico Pinchan 2000 RPM con batería y cargador",
+      "precio": 208.74,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_673472-MLA113181518332_072026-AB.webp",
+      "fecha_consulta": "2026-12-01T08:18",
+      "precio_antes": 986.5,
+      "comision_pct": 14,
+      "vendidos": "+50mil vendidos",
+      "url_afiliado": "https://meli.la/2YffgiF"
+    },
+    {
+      "id": "TM-152",
+      "tienda": "Temu",
+      "categoria": "Hogar",
+      "nombre": "Zapatera organizador de clóset multiusos gris",
+      "precio": 165.57,
+      "imagen": "https://img.kwcdn.com/local-goods-image-g/3a53d0e5/e19e55d0-5577-416d-9b71-95aa26eb2e6e/6f6f68edd94a83ccab52d569663ef061.png.a.jpg",
+      "fecha_consulta": "2026-12-01T08:18",
+      "comision_pct": 30,
+      "vendidos": "+2.6K ventas",
+      "url_afiliado": "https://temu.to/k/g17hnz9kiae"
     }
   ],
   "whatsapp_canal": "",
