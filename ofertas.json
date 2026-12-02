@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T14:02:38.216Z",
+  "actualizado": "2026-12-02T14:17:38.395Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -2667,6 +2667,83 @@
       "comision_pct": 7,
       "vendidos": "+800 pedidos",
       "url_afiliado": "https://s.click.aliexpress.com/e/_c3kCuHh7"
+    },
+    {
+      "id": "ML-172",
+      "tienda": "Mercado Libre",
+      "categoria": "Cocina",
+      "nombre": "Recipientes herméticos de vidrio para cocina 5 piezas",
+      "precio": 239,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_854143-MLA117870991449_092026-AB.webp",
+      "fecha_consulta": "2026-12-02T08:12",
+      "precio_antes": 399,
+      "comision_pct": 19,
+      "vendidos": "+50mil vendidos",
+      "url_afiliado": "https://meli.la/2336PSB"
+    },
+    {
+      "id": "ML-173",
+      "tienda": "Mercado Libre",
+      "categoria": "Hogar",
+      "nombre": "Guantes de nitrilo sin látex y sin polvo 500 piezas",
+      "precio": 379,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_893229-MLM117898140165_092026-AB.webp",
+      "fecha_consulta": "2026-12-02T08:12",
+      "precio_antes": 599,
+      "comision_pct": 19,
+      "vendidos": "+100mil vendidos",
+      "url_afiliado": "https://meli.la/1KLFQhj"
+    },
+    {
+      "id": "ML-174",
+      "tienda": "Mercado Libre",
+      "categoria": "Auto",
+      "nombre": "Hidrolavadora eléctrica portátil 1600 PSI 1200 W Trent",
+      "precio": 899,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_745863-MLA121535071811_112026-AB.webp",
+      "fecha_consulta": "2026-12-02T08:12",
+      "precio_antes": 2299,
+      "comision_pct": 14,
+      "vendidos": "+250mil vendidos",
+      "url_afiliado": "https://meli.la/2V7aRXi"
+    },
+    {
+      "id": "ML-175",
+      "tienda": "Mercado Libre",
+      "categoria": "Moda",
+      "nombre": "Chamarra térmica para hombre con gorro desmontable",
+      "precio": 380,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_816985-MLM112973837799_062026-AB.webp",
+      "fecha_consulta": "2026-12-02T08:12",
+      "precio_antes": 498,
+      "comision_pct": 18,
+      "vendidos": "+10mil vendidos",
+      "url_afiliado": "https://meli.la/15joXEv"
+    },
+    {
+      "id": "TM-153",
+      "tienda": "Temu",
+      "categoria": "Auto",
+      "nombre": "Cargador de batería para auto y moto 12 V 6 A con pantalla LCD",
+      "precio": 147.18,
+      "imagen": "https://img.kwcdn.com/local-goods-image-g/2123a63d84/7cf85d1d-c525-43b2-be08-fa8f7df94f70_1254x1254.png",
+      "fecha_consulta": "2026-12-02T08:16",
+      "comision_pct": 30,
+      "vendidos": "+1.8K ventas",
+      "url_afiliado": "https://temu.to/k/gjdkm66oifo"
+    },
+    {
+      "id": "AE-057",
+      "tienda": "AliExpress",
+      "categoria": "Hogar",
+      "nombre": "Proyector de estrellas LED USB con control remoto",
+      "precio": 254.77,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S25346669ec074de99ad8b5f9b6c0dfb7z.jpg",
+      "fecha_consulta": "2026-12-02T08:16",
+      "precio_antes": 698.68,
+      "comision_pct": 7,
+      "vendidos": "600+ vendidos",
+      "url_afiliado": "https://s.click.aliexpress.com/e/_c4B0c5EV"
     }
   ],
   "whatsapp_canal": "",
