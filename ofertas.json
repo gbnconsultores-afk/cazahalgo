@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T14:17:38.395Z",
+  "actualizado": "2026-12-02T14:33:58.658Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -2744,6 +2744,56 @@
       "comision_pct": 7,
       "vendidos": "600+ vendidos",
       "url_afiliado": "https://s.click.aliexpress.com/e/_c4B0c5EV"
+    },
+    {
+      "id": "ML-176",
+      "tienda": "Mercado Libre",
+      "categoria": "Juguetes",
+      "nombre": "Trampolín Cuory 1.4 m con red de seguridad",
+      "precio": 639,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_680557-MLA96075271351_102025-O.webp",
+      "fecha_consulta": "2026-12-02T08:45",
+      "precio_antes": 1598,
+      "vendidos": "+10mil vendidos",
+      "url_afiliado": "https://meli.la/2YyBbhK"
+    },
+    {
+      "id": "ML-177",
+      "tienda": "Mercado Libre",
+      "categoria": "Juguetes",
+      "nombre": "Bloques magnéticos de construcción 100 piezas",
+      "precio": 236.76,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_848202-MLA120508123232_112026-O.webp",
+      "fecha_consulta": "2026-12-02T08:45",
+      "precio_antes": 493,
+      "vendidos": "+500 vendidos",
+      "url_afiliado": "https://meli.la/22bZcpA"
+    },
+    {
+      "id": "ML-178",
+      "tienda": "Mercado Libre",
+      "categoria": "Laptops",
+      "nombre": "Laptop HP 14 Intel N150 4 GB 128 GB color oro rosa",
+      "precio": 4176,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_921649-MLA94981379757_102025-O.webp",
+      "fecha_consulta": "2026-12-02T08:45",
+      "precio_antes": 6460,
+      "comision_pct": 13,
+      "vendidos": "+5mil vendidos",
+      "url_afiliado": "https://meli.la/31d7iSR"
+    },
+    {
+      "id": "ML-179",
+      "tienda": "Mercado Libre",
+      "categoria": "Laptops",
+      "nombre": "Laptop HP 14 Intel N150 4 GB 128 GB azul",
+      "precio": 4949,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_997830-MLA118225657104_102026-O.webp",
+      "fecha_consulta": "2026-12-02T08:45",
+      "precio_antes": 9999,
+      "comision_pct": 13,
+      "vendidos": "+500 vendidos",
+      "url_afiliado": "https://meli.la/1e5CH3T"
     }
   ],
   "whatsapp_canal": "",
