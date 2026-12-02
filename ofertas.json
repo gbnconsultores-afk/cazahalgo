@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T13:43:36.103Z",
+  "actualizado": "2026-12-02T14:02:38.216Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -2602,6 +2602,71 @@
       "comision_pct": 30,
       "vendidos": "+2.6K ventas",
       "url_afiliado": "https://temu.to/k/g17hnz9kiae"
+    },
+    {
+      "id": "ML-130",
+      "tienda": "Mercado Libre",
+      "categoria": "Audio",
+      "nombre": "Bocina portátil Aiwa AWS600BT resistente al agua",
+      "precio": 899.05,
+      "precio_antes": 1666,
+      "comision_pct": 9,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_655583-MLA99989998391_112025-AB.webp",
+      "url_afiliado": "https://meli.la/2g63C2A",
+      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "vendidos": "+50 mil"
+    },
+    {
+      "id": "ML-160",
+      "tienda": "Mercado Libre",
+      "categoria": "Cocina",
+      "nombre": "Freidora de aire digital SIGNA 5 L con ventana transparente",
+      "precio": 799,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_636557-MLA105118617199_012026-O.webp",
+      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "precio_antes": 1999,
+      "comision_pct": 9,
+      "vendidos": "+5 mil",
+      "url_afiliado": "https://meli.la/2zw2FPL"
+    },
+    {
+      "id": "AE-030",
+      "tienda": "AliExpress",
+      "categoria": "Cómputo",
+      "nombre": "KBDiy teclas samurái azules GMK 174 teclas",
+      "precio": 385.9,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7bd9880aead4e8b973c797f02f3b5f9J.jpg",
+      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "precio_antes": 916.43,
+      "comision_pct": 3,
+      "vendidos": "+27 pedidos",
+      "url_afiliado": "https://s.click.aliexpress.com/e/_c2Rqlk3x"
+    },
+    {
+      "id": "AE-043",
+      "tienda": "AliExpress",
+      "categoria": "Zapatos",
+      "nombre": "Sandalias de piel para hombre planas",
+      "precio": 437.9,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf923890e37646efb283d1b4158e51adK.jpg",
+      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "precio_antes": 553.04,
+      "comision_pct": 7,
+      "vendidos": "+40 pedidos",
+      "url_afiliado": "https://s.click.aliexpress.com/e/_c3MEooBF"
+    },
+    {
+      "id": "AE-053",
+      "tienda": "AliExpress",
+      "categoria": "Celulares",
+      "nombre": "Soporte plegable universal para teléfono",
+      "precio": 21.9,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S63af14e1f31e41e1b8d34db6b701134bS.png",
+      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "precio_antes": 79.5,
+      "comision_pct": 7,
+      "vendidos": "+800 pedidos",
+      "url_afiliado": "https://s.click.aliexpress.com/e/_c3kCuHh7"
     }
   ],
   "whatsapp_canal": "",
