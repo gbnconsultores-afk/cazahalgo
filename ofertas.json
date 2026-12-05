@@ -1,42 +1,30 @@
 {
-  "actualizado": "2026-12-05T23:34:25.782Z",
+  "actualizado": "2026-12-05T23:35:44.956Z",
   "whatsapp": "",
   "ofertas": [
-    {
-      "id": "ML-008",
-      "tienda": "Mercado Libre",
-      "categoria": "Cocina",
-      "nombre": "Licuadora Ninja Professional Plus BN701 1400 W, 2.1 L",
-      "precio": 1562,
-      "precio_antes": 2499,
-      "comision_pct": 9,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_840235-MLA119602283702_112026-AB.webp",
-      "url_afiliado": "https://meli.la/2eC9gM9",
-      "fecha_consulta": "2026-12-02T13:43:30Z"
-    },
     {
       "id": "ML-010",
       "tienda": "Mercado Libre",
       "categoria": "Herramientas",
       "nombre": "Motosierra a gasolina 20 pulgadas 58 cc con 2 barras y 2 cadenas",
       "precio": 1224,
-      "precio_antes": 1913,
+      "precio_antes": 1499,
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_893763-MLA99940055393_112025-AB.webp",
       "url_afiliado": "https://meli.la/2R6J2bs",
-      "fecha_consulta": "2026-12-02T13:43:30Z"
+      "fecha_consulta": "2026-12-05T23:35:44Z"
     },
     {
       "id": "ML-108",
       "tienda": "Mercado Libre",
       "categoria": "Celulares",
       "nombre": "Celular resistente Ulefone Armor X13, 64 GB, visión nocturna",
-      "precio": 3649,
+      "precio": 3582,
       "precio_antes": 5936,
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_802947-MLA108801942041_032026-AB.webp",
       "url_afiliado": "https://meli.la/158UNQu",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+1,000"
     },
     {
@@ -49,7 +37,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_662946-MLA99389923310_112025-AB.webp",
       "url_afiliado": "https://meli.la/1gFBZko",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+10 mil"
     },
     {
@@ -62,7 +50,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_787036-MLA110677171991_042026-AB.webp",
       "url_afiliado": "https://meli.la/2WUJYZu",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+1,000"
     },
     {
@@ -75,7 +63,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_615175-MLA105810346746_022026-AB.webp",
       "url_afiliado": "https://meli.la/2hWNoYK",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+10 mil"
     },
     {
@@ -88,7 +76,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_954150-MLA115715040804_092026-AB.webp",
       "url_afiliado": "https://meli.la/2DrDXfX",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+1,000"
     },
     {
@@ -101,7 +89,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_925989-MLA121709821499_112026-AB.webp",
       "url_afiliado": "https://meli.la/1GLT45n",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+1,000"
     },
     {
@@ -114,7 +102,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_626437-MLA102581116846_122025-AB.webp",
       "url_afiliado": "https://meli.la/1W7i4nt",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+1,000"
     },
     {
@@ -127,34 +115,8 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_761801-MLA115887122006_092026-AB.webp",
       "url_afiliado": "https://meli.la/2ccjSNy",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+500"
-    },
-    {
-      "id": "ML-128",
-      "tienda": "Mercado Libre",
-      "categoria": "Audio",
-      "nombre": "Audífonos HOVITA con reducción de ruido y traducción",
-      "precio": 239,
-      "precio_antes": 489,
-      "comision_pct": 9,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_955833-MLA109072561601_032026-AB.webp",
-      "url_afiliado": "https://meli.la/21YanyR",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
-      "vendidos": "+1,000"
-    },
-    {
-      "id": "ML-131",
-      "tienda": "Mercado Libre",
-      "categoria": "Audio",
-      "nombre": "Bocina Bluetooth RGB, 36 h de batería, radio FM",
-      "precio": 314,
-      "precio_antes": 1299,
-      "comision_pct": 39,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_958769-MLA101402501912_122025-AB.webp",
-      "url_afiliado": "https://meli.la/1VZ6CPN",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
-      "vendidos": "+5 mil"
     },
     {
       "id": "ML-132",
@@ -166,7 +128,7 @@
       "comision_pct": 13,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_726422-MLA110826008180_052026-AB.webp",
       "url_afiliado": "https://meli.la/2q2BYqz",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+100"
     },
     {
@@ -179,21 +141,8 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_883921-MLA100495865267_122025-AB.webp",
       "url_afiliado": "https://meli.la/2Foroce",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+5 mil"
-    },
-    {
-      "id": "ML-141",
-      "tienda": "Mercado Libre",
-      "categoria": "Smartwatch",
-      "nombre": "Combo smartwatch con llamadas + audífonos inalámbricos",
-      "precio": 230.47,
-      "precio_antes": 498,
-      "comision_pct": 19,
-      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_820809-MLA113080727920_072026-AB.webp",
-      "url_afiliado": "https://meli.la/21RVrwQ",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
-      "vendidos": "+10 mil"
     },
     {
       "id": "ML-143",
@@ -205,7 +154,7 @@
       "comision_pct": 17,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_998160-MLA96422000501_102025-AB.webp",
       "url_afiliado": "https://meli.la/1naMkcb",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+5 mil"
     },
     {
@@ -218,7 +167,7 @@
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_694610-MLA97648568378_112025-AB.webp",
       "url_afiliado": "https://meli.la/1dqu7GG",
-      "fecha_consulta": "2026-12-02T13:43:30Z"
+      "fecha_consulta": "2026-12-05T23:35:44Z"
     },
     {
       "id": "ML-151",
@@ -230,7 +179,7 @@
       "comision_pct": 14,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_685700-MLA100044038077_122025-AB.webp",
       "url_afiliado": "https://meli.la/1dFGcfu",
-      "fecha_consulta": "2026-12-02T13:43:30Z"
+      "fecha_consulta": "2026-12-05T23:35:44Z"
     },
     {
       "id": "ML-152",
@@ -242,7 +191,7 @@
       "comision_pct": 18,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_921400-MLM109799689626_042026-AB.webp",
       "url_afiliado": "https://meli.la/2fLDK8N",
-      "fecha_consulta": "2026-12-02T13:43:30Z"
+      "fecha_consulta": "2026-12-05T23:35:44Z"
     },
     {
       "id": "TM-014",
@@ -283,9 +232,9 @@
       "tienda": "Mercado Libre",
       "categoria": "Herramientas",
       "nombre": "Escalera telescópica de aluminio tipo tijera, 16 peldaños, 5 m",
-      "precio": 1859,
+      "precio": 1899,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_974802-MLA120100681284_112026-F.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 3466,
       "comision_pct": 19,
       "vendidos": "+5 mil",
@@ -298,7 +247,7 @@
       "nombre": "Chaqueta cortavientos impermeable unisex para montañismo",
       "precio": 298.6,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_938997-MLM108783613021_032026-F-chaqueta-casual-montanismo-cortavientos-e-impermeable-unisex.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 498,
       "comision_pct": 18,
       "vendidos": "+50 mil",
@@ -311,22 +260,11 @@
       "nombre": "Freidora de aire horno de convección 12 L MasterChef Hukën, acero inoxidable",
       "precio": 2127,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_632183-MLA99872600675_112025-O.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 4299,
       "comision_pct": 17,
       "vendidos": "+1000",
       "url_afiliado": "https://meli.la/2Z8hrXn"
-    },
-    {
-      "id": "SH-004",
-      "tienda": "Shein",
-      "categoria": "Zapatos",
-      "nombre": "Botas Chelsea negras para mujer",
-      "precio": 205.07,
-      "precio_antes": 395,
-      "imagen": "https://img.ltwebstatic.com/images3_spmp/2025/02/13/8c/1739436667f4e650757181904c268cf79a964edd81_thumbnail_405x552.jpg",
-      "url": "https://www.shein.com.mx/x-p-56790528.html",
-      "fecha_consulta": "2026-12-02T13:43:30Z"
     },
     {
       "id": "SH-011",
@@ -390,7 +328,7 @@
       "nombre": "Parka con capucha y forro polar para mujer",
       "precio": 498,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_724983-MLM119699105867_102026-O-parka-con-capucha-y-forro-polar-para-mujer.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 996,
       "comision_pct": 18,
       "vendidos": "+5 mil",
@@ -1367,19 +1305,6 @@
       "precio_antes": 202.95,
       "comision_pct": 0,
       "url": "https://www.shein.com.mx/x-p-369062580.html"
-    },
-    {
-      "id": "ML-168",
-      "tienda": "Mercado Libre",
-      "categoria": "Audio",
-      "nombre": "Bocina JBL Go 5 portátil ultracompacta e impermeable",
-      "precio": 649,
-      "imagen": "https://http2.mlstatic.com/D_NQ_NP_941662-MLA110412128948_052026-O.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
-      "precio_antes": 1009,
-      "comision_pct": 9,
-      "vendidos": "+5 mil",
-      "url_afiliado": "https://meli.la/2L1j9tX"
     },
     {
       "id": "AE-001",
@@ -2572,7 +2497,7 @@
       "nombre": "Recipientes herméticos de almacenamiento de cocina 12 piezas",
       "precio": 198,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_778976-MLA111876334416_062026-AB.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 498,
       "comision_pct": 14,
       "vendidos": "+50mil vendidos",
@@ -2585,7 +2510,7 @@
       "nombre": "Kit de taladro inalámbrico Pinchan 2000 RPM con batería y cargador",
       "precio": 208.74,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_673472-MLA113181518332_072026-AB.webp",
-      "fecha_consulta": "2026-12-02T13:43:30Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 986.5,
       "comision_pct": 14,
       "vendidos": "+50mil vendidos",
@@ -2608,12 +2533,12 @@
       "tienda": "Mercado Libre",
       "categoria": "Audio",
       "nombre": "Bocina portátil Aiwa AWS600BT resistente al agua",
-      "precio": 899.05,
+      "precio": 899,
       "precio_antes": 1666,
       "comision_pct": 9,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_655583-MLA99989998391_112025-AB.webp",
       "url_afiliado": "https://meli.la/2g63C2A",
-      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "vendidos": "+50 mil"
     },
     {
@@ -2623,7 +2548,7 @@
       "nombre": "Freidora de aire digital SIGNA 5 L con ventana transparente",
       "precio": 799,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_636557-MLA105118617199_012026-O.webp",
-      "fecha_consulta": "2026-12-02T13:30:00Z",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 1999,
       "comision_pct": 9,
       "vendidos": "+5 mil",
@@ -2675,7 +2600,7 @@
       "nombre": "Recipientes herméticos de vidrio para cocina 5 piezas",
       "precio": 239,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_854143-MLA117870991449_092026-AB.webp",
-      "fecha_consulta": "2026-12-02T08:12",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 399,
       "comision_pct": 19,
       "vendidos": "+50mil vendidos",
@@ -2688,7 +2613,7 @@
       "nombre": "Guantes de nitrilo sin látex y sin polvo 500 piezas",
       "precio": 379,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_893229-MLM117898140165_092026-AB.webp",
-      "fecha_consulta": "2026-12-02T08:12",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 599,
       "comision_pct": 19,
       "vendidos": "+100mil vendidos",
@@ -2699,9 +2624,9 @@
       "tienda": "Mercado Libre",
       "categoria": "Auto",
       "nombre": "Hidrolavadora eléctrica portátil 1600 PSI 1200 W Trent",
-      "precio": 899,
+      "precio": 856,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_745863-MLA121535071811_112026-AB.webp",
-      "fecha_consulta": "2026-12-02T08:12",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 2299,
       "comision_pct": 14,
       "vendidos": "+250mil vendidos",
@@ -2714,7 +2639,7 @@
       "nombre": "Chamarra térmica para hombre con gorro desmontable",
       "precio": 380,
       "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_816985-MLM112973837799_062026-AB.webp",
-      "fecha_consulta": "2026-12-02T08:12",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 498,
       "comision_pct": 18,
       "vendidos": "+10mil vendidos",
@@ -2752,7 +2677,7 @@
       "nombre": "Trampolín Cuory 1.4 m con red de seguridad",
       "precio": 639,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_680557-MLA96075271351_102025-O.webp",
-      "fecha_consulta": "2026-12-02T08:45",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 1598,
       "vendidos": "+10mil vendidos",
       "url_afiliado": "https://meli.la/2YyBbhK"
@@ -2764,7 +2689,7 @@
       "nombre": "Bloques magnéticos de construcción 100 piezas",
       "precio": 236.76,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_848202-MLA120508123232_112026-O.webp",
-      "fecha_consulta": "2026-12-02T08:45",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 493,
       "vendidos": "+500 vendidos",
       "url_afiliado": "https://meli.la/22bZcpA"
@@ -2776,7 +2701,7 @@
       "nombre": "Laptop HP 14 Intel N150 4 GB 128 GB color oro rosa",
       "precio": 4176,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_921649-MLA94981379757_102025-O.webp",
-      "fecha_consulta": "2026-12-05T17:35",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 6460,
       "comision_pct": 9,
       "vendidos": "+5mil vendidos",
@@ -2789,7 +2714,7 @@
       "nombre": "Laptop HP 14 Intel N150 4 GB 128 GB azul",
       "precio": 4949,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_997830-MLA118225657104_102026-O.webp",
-      "fecha_consulta": "2026-12-02T08:45",
+      "fecha_consulta": "2026-12-05T23:35:44Z",
       "precio_antes": 9999,
       "comision_pct": 13,
       "vendidos": "+500 vendidos",
@@ -2858,42 +2783,11 @@
       "url": "https://temu.to/k/g002r59zyxm"
     },
     {
-      "tienda": "AliExpress",
-      "titulo": "$2,000 de descuento",
-      "condicion": "En compras de $10,000 o más. Big Sale AliExpress, termina 3 dic. 2026 19:59 (CT); un código por pedido. Verificado 29/11/2026.",
-      "codigo": "MXBF12",
-      "url": "https://s.click.aliexpress.com/e/_c3yLd3hf",
-      "vence": "2026-12-03"
-    },
-    {
-      "tienda": "AliExpress",
-      "titulo": "$1,200 de descuento",
-      "condicion": "En compras de $8,000 o más. Big Sale AliExpress, termina 3 dic. 2026 19:59 (CT); un código por pedido. Verificado 29/11/2026.",
-      "codigo": "MXBF8",
-      "url": "https://s.click.aliexpress.com/e/_c3yLd3hf",
-      "vence": "2026-12-03"
-    },
-    {
-      "tienda": "AliExpress",
-      "titulo": "$600 de descuento",
-      "condicion": "En compras de $3,000 o más. Big Sale AliExpress, termina 3 dic. 2026 19:59 (CT); un código por pedido. Verificado 29/11/2026.",
-      "codigo": "MXBF11",
-      "url": "https://s.click.aliexpress.com/e/_c3yLd3hf",
-      "vence": "2026-12-03"
-    },
-    {
       "tienda": "Temu",
       "titulo": "Precio accesible",
       "condicion": "Nuevos usuarios de la app",
       "codigo": "rfb568357",
       "url": "https://temu.to/k/g6vuj2kng1w"
-    },
-    {
-      "tienda": "AliExpress",
-      "titulo": "Cyber Monday AliExpress",
-      "condicion": "Del 30 de noviembre al 3 de diciembre de 2026. Descuentos y cupones en la página de la campaña.",
-      "url": "https://s.click.aliexpress.com/e/_c3qunwyZ",
-      "id": "CUP-cyber-monday-aliexpress"
     },
     {
       "tienda": "Mercado Libre",
