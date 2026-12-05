@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T16:51:38.864Z",
+  "actualizado": "2026-12-05T23:34:25.782Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -2272,9 +2272,9 @@
       "nombre": "Botas de nieve para mujer con forro cálido",
       "precio": 181.03,
       "imagen": "https://img.kwcdn.com/local-goods-image-g/21f0664ec0/ba0eb9e4-6598-45ed-be76-8f69f74fb145_800x800.jpeg.format.jpg",
-      "fecha_consulta": "2026-11-30T09:03",
+      "fecha_consulta": "2026-12-05T17:38",
       "comision_pct": 30,
-      "vendidos": "+5.3K ventas",
+      "vendidos": "+5.7K ventas",
       "url_afiliado": "https://temu.to/k/g025jglr956"
     },
     {
@@ -2776,9 +2776,9 @@
       "nombre": "Laptop HP 14 Intel N150 4 GB 128 GB color oro rosa",
       "precio": 4176,
       "imagen": "https://http2.mlstatic.com/D_NQ_NP_921649-MLA94981379757_102025-O.webp",
-      "fecha_consulta": "2026-12-02T08:45",
+      "fecha_consulta": "2026-12-05T17:35",
       "precio_antes": 6460,
-      "comision_pct": 13,
+      "comision_pct": 9,
       "vendidos": "+5mil vendidos",
       "url_afiliado": "https://meli.la/31d7iSR"
     },
@@ -2794,6 +2794,58 @@
       "comision_pct": 13,
       "vendidos": "+500 vendidos",
       "url_afiliado": "https://meli.la/1e5CH3T"
+    },
+    {
+      "id": "ML-180",
+      "tienda": "Mercado Libre",
+      "categoria": "Juguetes",
+      "nombre": "Gimnasio musical con piano y tapete de juegos para bebé",
+      "precio": 249,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_679729-MLM112213168396_062026-AB-gimnasio-piano-musical-tapete-de-juegos-para-bebes-pataditas.webp",
+      "fecha_consulta": "2026-12-05T17:35",
+      "precio_antes": 399,
+      "comision_pct": 19,
+      "vendidos": "+100mil vendidos",
+      "url_afiliado": "https://meli.la/1wpMsHp"
+    },
+    {
+      "id": "ML-182",
+      "tienda": "Mercado Libre",
+      "categoria": "Belleza",
+      "nombre": "Kit Garnier Express Aclara vitamina C: gel limpiador sérum y crema FPS30",
+      "precio": 371,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_717199-MLA120884645535_112026-AB.webp",
+      "fecha_consulta": "2026-12-05T17:35",
+      "precio_antes": 580,
+      "comision_pct": 14,
+      "vendidos": "+500mil vendidos",
+      "url_afiliado": "https://meli.la/2C2NSQB"
+    },
+    {
+      "id": "ML-183",
+      "tienda": "Mercado Libre",
+      "categoria": "Juguetes",
+      "nombre": "Carro montable eléctrico Buggy 12 V con control remoto Kids House azul",
+      "precio": 2386,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_954351-MLA117317887666_102026-AB.webp",
+      "fecha_consulta": "2026-12-05T17:35",
+      "precio_antes": 3999,
+      "comision_pct": 14,
+      "vendidos": "+1000 vendidos",
+      "url_afiliado": "https://meli.la/1tK28NJ"
+    },
+    {
+      "id": "ML-184",
+      "tienda": "Mercado Libre",
+      "categoria": "Belleza",
+      "nombre": "Perfume Lattafa Khamrah Waha Eau de Parfum 100 ml",
+      "precio": 719.52,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_799282-MLA118070071717_092026-AB.webp",
+      "fecha_consulta": "2026-12-05T17:35",
+      "precio_antes": 1499,
+      "comision_pct": 14,
+      "vendidos": "+1000 vendidos",
+      "url_afiliado": "https://meli.la/251ixu2"
     }
   ],
   "whatsapp_canal": "",
