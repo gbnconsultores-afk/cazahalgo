@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T23:35:44.956Z",
+  "actualizado": "2026-12-06T21:21:08.623Z",
   "whatsapp": "",
   "ofertas": [
     {
@@ -2771,6 +2771,83 @@
       "comision_pct": 14,
       "vendidos": "+1000 vendidos",
       "url_afiliado": "https://meli.la/251ixu2"
+    },
+    {
+      "id": "ML-185",
+      "tienda": "Mercado Libre",
+      "categoria": "Juguetes",
+      "nombre": "Bloques magnéticos de construcción para niños 149 piezas",
+      "precio": 429,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_790013-MLA109139088094_042026-AB.webp",
+      "fecha_consulta": "2026-12-06T15:35",
+      "precio_antes": 799,
+      "comision_pct": 19,
+      "vendidos": "+10mil vendidos",
+      "url_afiliado": "https://meli.la/2Mbf2SG"
+    },
+    {
+      "id": "ML-186",
+      "tienda": "Mercado Libre",
+      "categoria": "Juguetes",
+      "nombre": "Vehículo anfibio a control remoto Zacro Tiburón 4WD agua y tierra con luces LED",
+      "precio": 440.51,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_867572-MLA116081314033_082026-AB.webp",
+      "fecha_consulta": "2026-12-06T15:35",
+      "precio_antes": 899,
+      "comision_pct": 18,
+      "vendidos": "+100 vendidos",
+      "url_afiliado": "https://meli.la/32jtGwh"
+    },
+    {
+      "id": "ML-187",
+      "tienda": "Mercado Libre",
+      "categoria": "Laptops",
+      "nombre": "Laptop Dell Latitude 5430 Core i7 16 GB RAM 512 GB SSD reacondicionada",
+      "precio": 8799,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_957305-MLM121106467489_112026-AB.webp",
+      "fecha_consulta": "2026-12-06T15:35",
+      "precio_antes": 14998,
+      "comision_pct": 13,
+      "vendidos": "+50 vendidos",
+      "url_afiliado": "https://meli.la/2m6tJTD"
+    },
+    {
+      "id": "ML-188",
+      "tienda": "Mercado Libre",
+      "categoria": "Moda",
+      "nombre": "Chamarra cortavientos de piel para mujer",
+      "precio": 426.27,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_723440-MLM119468213752_112026-AB-chamarras-mujer-chaqueta-cortavientos-de-piel-para-mujer.webp",
+      "fecha_consulta": "2026-12-06T15:35",
+      "precio_antes": 799,
+      "comision_pct": 18,
+      "vendidos": "+10mil vendidos",
+      "url_afiliado": "https://meli.la/2TRVTXW"
+    },
+    {
+      "id": "ML-189",
+      "tienda": "Mercado Libre",
+      "categoria": "Moda",
+      "nombre": "Bolsa bandolera para mujer impermeable con varios bolsillos negra",
+      "precio": 148,
+      "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_865159-MLA116653911921_082026-AB.webp",
+      "fecha_consulta": "2026-12-06T15:35",
+      "precio_antes": 499,
+      "comision_pct": 19,
+      "vendidos": "+1000 vendidos",
+      "url_afiliado": "https://meli.la/1Rk7HaT"
+    },
+    {
+      "id": "TM-190",
+      "tienda": "Temu",
+      "categoria": "Electrónica",
+      "nombre": "Batería portátil YISEN 20000 mAh carga rápida con 4 cables integrados y pantalla LED",
+      "precio": 139.8,
+      "imagen": "https://img.kwcdn.com/local-goods-image-g/20ef5f25b0/9049b26e-cdf5-4281-98e0-93d4713dacac_1000x1000.png.format.jpg",
+      "fecha_consulta": "2026-12-06T15:38",
+      "comision_pct": 30,
+      "vendidos": "+8K ventas",
+      "url_afiliado": "https://temu.to/k/g1rcqh0vfb3"
     }
   ],
   "whatsapp_canal": "",
