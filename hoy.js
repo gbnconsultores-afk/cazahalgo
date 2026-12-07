@@ -7,8 +7,16 @@
   Promise.all([fetch('hoy.json', { cache: 'no-store' }).then((r) => r.json()), fetch('ofertas.json', { cache: 'no-store' }).then((r) => r.json())])
     .then(([hoy, data]) => {
       const porId = new Map((data.ofertas || []).map((o) => [o.id, o]));
-      const items = (hoy.ids || []).map((id) => porId.get(id)).filter(Boolean);
-      if (hoy.fecha) document.getElementById('hFecha').textContent = 'Video del ' + hoy.fecha + '. Toca el producto para comprarlo directo en la tienda.';
+      // ?o=ID1,ID2 → solo esas ofertas (enlace por producto desde Facebook/TikTok)
+      const pedidos = (new URLSearchParams(location.search).get('o') || '').split(',').map((s) => s.trim()).filter(Boolean).slice(0, 10);
+      const unoSolo = pedidos.map((id) => porId.get(id)).filter(Boolean);
+      const items = unoSolo.length ? unoSolo : (hoy.ids || []).map((id) => porId.get(id)).filter(Boolean);
+      if (unoSolo.length) {
+        document.querySelector('.h-top h1').textContent = unoSolo.length === 1 ? 'Tu oferta CAZAHAL GO!' : 'Tus ofertas CAZAHAL GO!';
+        document.getElementById('hFecha').innerHTML = 'Toca el producto para comprarlo directo en la tienda. <a href="/hoy">Ver las ofertas de hoy</a>';
+      } else if (pedidos.length) {
+        document.getElementById('hFecha').textContent = 'Esa oferta ya terminó. Estas son las ofertas de hoy:';
+      } else if (hoy.fecha) document.getElementById('hFecha').textContent = 'Video del ' + hoy.fecha + '. Toca el producto para comprarlo directo en la tienda.';
       if (!items.length) { lista.innerHTML = '<p class="h-vacio">Hoy no hay video. <a href="/">Mira todas las ofertas</a>.</p>'; return; }
       lista.innerHTML = items.map((o, i) => {
         const url = seguro(o.url_afiliado || o.url); if (!url) return '';
