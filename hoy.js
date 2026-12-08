@@ -23,7 +23,7 @@
       lista.innerHTML = items.map((o, i) => {
         const url = seguro(o.url_afiliado || o.url); if (!url) return '';
         const pct = o.precio_antes ? Math.round((1 - o.precio / o.precio_antes) * 100) : 0;
-        return '<a class="h-item" href="' + esc(url) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">' +
+        return '<a class="h-item" href="' + esc(window.CZ_CLICS && o.id ? CZ_CLICS.trackedHref(o.id) : url) + '" data-direct-url="' + esc(url) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">' +
           '<span class="h-num">' + (i + 1) + '</span>' +
           (seguro(o.imagen) ? '<img src="' + esc(seguro(o.imagen)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '') +
           '<span class="h-txt"><span class="h-nom">' + esc(o.nombre) + '</span>' +

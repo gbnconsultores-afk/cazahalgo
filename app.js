@@ -46,7 +46,7 @@
     const nv = nivel(o.pct); const url = seguro(o.url_afiliado || o.url);
     const share = `${o.nombre} a ${fmt(o.precio)} en ${o.tienda}. Visto en CAZAHAL GO!: https://cazahalgo.com/#${o.id}`;
     const btns = [];
-    if (url) btns.push(`<a class="btn ir" href="${esc(url)}" target="_blank" rel="${o.url_afiliado ? 'sponsored ' : ''}nofollow noopener noreferrer">Ver oferta en ${esc(o.tienda)}</a>`);
+    if (url) btns.push(`<a class="btn ir" href="${esc(window.CZ_CLICS && o.id ? CZ_CLICS.trackedHref(o.id) : url)}" data-direct-url="${esc(url)}" target="_blank" rel="${o.url_afiliado ? 'sponsored ' : ''}nofollow noopener noreferrer">Comprar en ${esc(o.tienda)}</a>`);
     if (seguro(o.url_tienda_propia)) btns.push(`<a class="btn sec" href="${esc(seguro(o.url_tienda_propia))}" target="_blank" rel="noopener">Comprar en nuestra tienda</a>`);
     if (data.whatsapp && o.venta_directa) btns.push(`<a class="btn sec" href="https://wa.me/${esc(data.whatsapp)}?text=${encodeURIComponent('Hola CAZAHAL GO!, me interesa: ' + o.nombre)}" target="_blank" rel="noopener">Pedir por WhatsApp</a>`);
     return `<article class="oferta" id="${esc(o.id)}">
