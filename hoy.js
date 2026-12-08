@@ -6,6 +6,8 @@
   const lista = document.getElementById('hLista');
   Promise.all([fetch('hoy.json', { cache: 'no-store' }).then((r) => r.json()), fetch('ofertas.json', { cache: 'no-store' }).then((r) => r.json())])
     .then(([hoy, data]) => {
+      const wa = document.getElementById('waCanalHoy');
+      if (wa && data.whatsapp_canal && seguro(data.whatsapp_canal)) { wa.href = seguro(data.whatsapp_canal); wa.hidden = false; }
       const porId = new Map((data.ofertas || []).map((o) => [o.id, o]));
       // ?o=ID1,ID2 → solo esas ofertas (enlace por producto desde Facebook/TikTok)
       const pedidos = (new URLSearchParams(location.search).get('o') || '').split(',').map((s) => s.trim()).filter(Boolean).slice(0, 10);
